@@ -1,0 +1,1870 @@
+{
+ "_note": "LoRA 名 → 作者。由 make_lora_authors.py 生成，别手改；要补作者请改脚本里的 OVERRIDE。 · 仓库版已去掉本机 roots 字段",
+ "generated": "2026-12-09 11:37:29",
+ "loras": {
+  "minimax_h3_character_swap_v1.1_ref2va_fro": {
+   "n": "minimax_h3_character_swap_v1.1_ref2va_fro",
+   "a": "NRDX",
+   "src": "civitai",
+   "m": "BFS - Best Face Swap",
+   "u": "https://civitai.com/models/2027766",
+   "p": "minimax_h3_character_swap_v1.1_ref2va_fro.safetensors"
+  },
+  "minimax_h3_fl2v_lightx2v_turbo_8step_v1.0_resized_avg_rank_24_bf16": {
+   "n": "minimax_h3_fl2v_lightx2v_turbo_8step_v1.0_resized_avg_rank_24_bf16",
+   "a": "AiMetatron",
+   "src": "civitai",
+   "m": "[NEW Released] Minimax H3 lightx2v turbo ComfyUI accelerator 4-8 steps LoRA",
+   "u": "https://civitai.com/models/1063735",
+   "p": "minimax_h3_fl2v_lightx2v_turbo_8step_v1.0_resized_avg_rank_24_bf16.safetensors"
+  },
+  "minimax_h3_fl2v_turbo_4step_v1.1_768p_comfyui_bf16": {
+   "n": "minimax_h3_fl2v_turbo_4step_v1.1_768p_comfyui_bf16",
+   "a": "tsolful",
+   "src": "civitai",
+   "m": "Minimax H3 Turbo Loras",
+   "u": "https://civitai.com/models/2837571",
+   "p": "minimax_h3_fl2v_turbo_4step_v1.1_768p_comfyui_bf16.safetensors"
+  },
+  "minimax_h3_ref2v_lightx2v_turbo_4step_v0.1_resized_avg_rank_20_bf16": {
+   "n": "minimax_h3_ref2v_lightx2v_turbo_4step_v0.1_resized_avg_rank_20_bf16",
+   "a": "AiMetatron",
+   "src": "civitai",
+   "m": "[NEW Released] Minimax H3 lightx2v turbo ComfyUI accelerator 4-8 steps LoRA",
+   "u": "https://civitai.com/models/1063735",
+   "p": "minimax_h3_ref2v_lightx2v_turbo_4step_v0.1_resized_avg_rank_20_bf16.safetensors"
+  },
+  "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16": {
+   "n": "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16",
+   "a": "tsolful",
+   "src": "civitai",
+   "m": "Minimax H3 Turbo Loras",
+   "u": "https://civitai.com/models/2837571",
+   "p": "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors"
+  },
+  "@style_ningenmame_e010": {
+   "n": "@style_ningenmame_e010",
+   "a": "True_987",
+   "src": "civitai",
+   "m": "artist：にんげんまめ / ningenmame Style - Anima & MOSS",
+   "u": "https://civitai.com/models/2783702",
+   "p": "Anima/@style_ningenmame_e010.safetensors"
+  },
+  "anima-base-1-light-concepts-v31": {
+   "n": "anima-base-1-light-concepts-v31",
+   "a": "motimalu",
+   "src": "civitai",
+   "m": "Light Concepts",
+   "u": "https://civitai.com/models/2459979",
+   "p": "Anima/anima-base-1-light-concepts-v31.safetensors"
+  },
+  "anima-base-1-masterpiece-v51": {
+   "n": "anima-base-1-masterpiece-v51",
+   "a": "motimalu",
+   "src": "civitai",
+   "m": "Aesthetic Quality Modifiers - Masterpiece",
+   "u": "https://civitai.com/models/929497",
+   "p": "Anima/anima-base-1-masterpiece-v51.safetensors"
+  },
+  "anima-highres-aesthetic-boost": {
+   "n": "anima-highres-aesthetic-boost",
+   "a": "circlestone_labs",
+   "src": "civitai",
+   "m": "Anima Highres/Aesthetic Boost",
+   "u": "https://civitai.com/models/2540444",
+   "p": "Anima/anima-highres-aesthetic-boost.safetensors"
+  },
+  "anima-turbo-lora-v0.2": {
+   "n": "anima-turbo-lora-v0.2",
+   "a": "circlestone_labs",
+   "src": "civitai",
+   "m": "Anima Turbo LoRA",
+   "u": "https://civitai.com/models/2560840",
+   "p": "Anima/anima-turbo-lora-v0.2.safetensors"
+  },
+  "anima_in_real_update_v2_epoch_20": {
+   "n": "Anima_in_real_update_v2_epoch_20",
+   "a": "Zoropaton",
+   "src": "civitai",
+   "m": "Anime in real",
+   "u": "https://civitai.com/models/1979448",
+   "p": "Anima/Anima_in_real_update_v2_epoch_20.safetensors"
+  },
+  "background_detailer_v1-step00000200": {
+   "n": "background_detailer_v1-step00000200",
+   "a": "lse14",
+   "src": "civitai",
+   "m": "Anima Detail Tweaker",
+   "u": "https://civitai.com/models/2620171",
+   "p": "Anima/background_detailer_v1-step00000200.safetensors"
+  },
+  "basic hands": {
+   "n": "basic hands",
+   "a": "CallMeFey",
+   "src": "civitai",
+   "m": "Basic Hands Improvement | Anima",
+   "u": "https://civitai.com/models/2783311",
+   "p": "Anima/basic hands.safetensors"
+  },
+  "gouache_an2.9b_v1": {
+   "n": "gouache_AN2.9B_v1",
+   "a": "Liquidn2",
+   "src": "civitai",
+   "m": "Gouache_and_flat_Pastel_colors",
+   "u": "https://civitai.com/models/686824",
+   "p": "Anima/gouache_AN2.9B_v1.safetensors"
+  },
+  "kinokohime_v2": {
+   "n": "kinokohime_v2",
+   "a": "WalkingMeat",
+   "src": "civitai",
+   "m": "Style - Kinokohime [NoobAI & Newbie & Anima]",
+   "u": "https://civitai.com/models/2354214",
+   "p": "Anima/kinokohime_v2.safetensors"
+  },
+  "konyakarasue_anima1_lora_v42": {
+   "n": "konyaKarasue_Anima1_lora_V42",
+   "a": "silvermoong",
+   "src": "civitai",
+   "m": "Artist Style: Konya Karasue",
+   "u": "https://civitai.com/models/1996304",
+   "p": "Anima/konyaKarasue_Anima1_lora_V42.safetensors"
+  },
+  "luminous anime  anima style c lorav1.1_anima_sun": {
+   "n": "Luminous Anime  Anima Style C LoRAv1.1_anima_sun",
+   "a": "sunstar05",
+   "src": "civitai",
+   "m": "Luminous Anime | Anima Style  C LoRA",
+   "u": "https://civitai.com/models/3019866",
+   "p": "Anima/Luminous Anime  Anima Style C LoRAv1.1_anima_sun.safetensors"
+  },
+  "maturefemaleslideranima": {
+   "n": "MatureFemaleSliderAnima",
+   "a": "Maruhashi",
+   "src": "civitai",
+   "m": "Mature slider",
+   "u": "https://civitai.com/models/2118055",
+   "p": "Anima/MatureFemaleSliderAnima.safetensors"
+  },
+  "mona_watercolor_anima_v2": {
+   "n": "mona_watercolor_anima_v2",
+   "a": "MonaDev",
+   "src": "civitai",
+   "m": "Mona's Watercolor Style",
+   "u": "https://civitai.com/models/2810089",
+   "p": "Anima/mona_watercolor_anima_v2.safetensors"
+  },
+  "realesrganx4plusanime_v1": {
+   "n": "realesrganX4plusAnime_v1",
+   "a": "",
+   "src": "",
+   "m": "",
+   "u": "",
+   "p": "Anima/realesrganX4plusAnime_v1.pt"
+  },
+  "columbina_anima_v1": {
+   "n": "Columbina_anima_v1",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Columbina コロンビーナ — Genshin Impact 原神 [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2971041",
+   "p": "Anima/角色/原神/Columbina_anima_v1.safetensors"
+  },
+  "nefer_anima_v1": {
+   "n": "Nefer_anima_v1",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Nefer ネフェル — Genshin Impact 原神 [Anima]",
+   "u": "https://civitai.com/models/2999701",
+   "p": "Anima/角色/原神/Nefer_anima_v1.safetensors"
+  },
+  "odette_anima_v1": {
+   "n": "Odette_anima_v1",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Odette オデット — Genshin Impact 原神 [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2851384",
+   "p": "Anima/角色/原神/Odette_anima_v1.safetensors"
+  },
+  "rhinedottir_anima_v1": {
+   "n": "Rhinedottir_anima_v1",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Rhinedottir レインドット — Genshin Impact 原神 [Anima]",
+   "u": "https://civitai.com/models/2970001",
+   "p": "Anima/角色/原神/Rhinedottir_anima_v1.safetensors"
+  },
+  "ronova_anima_v2": {
+   "n": "Ronova_anima_v2",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Ronova ロノヴァ — Genshin Impact 原神 [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2870245",
+   "p": "Anima/角色/原神/Ronova_anima_v2.safetensors"
+  },
+  "sandrone_anima_v1": {
+   "n": "Sandrone_anima_v1",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Sandrone サンドローネ — Genshin Impact 原神 [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2988151",
+   "p": "Anima/角色/原神/Sandrone_anima_v1.safetensors"
+  },
+  "vesna_anima_v1": {
+   "n": "Vesna_anima_v1",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Vesna ヴェスナ — Genshin Impact 原神 [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2869374",
+   "p": "Anima/角色/原神/Vesna_anima_v1.safetensors"
+  },
+  "vodyanitsa_anima_v2": {
+   "n": "Vodyanitsa_anima_v2",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Vodyanitsa ヴォジャニーツァ, 2 Outfits — Genshin Impact 原神 [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2869825",
+   "p": "Anima/角色/原神/Vodyanitsa_anima_v2.safetensors"
+  },
+  "aha_anima_v1": {
+   "n": "Aha_anima_v1",
+   "a": "novowels",
+   "src": "civitai",
+   "m": "Nihilux/Aeon ★ Aha/虚照/星神★アッハ (Honkai: Star Rail) Anima LoRA [Anima v1.0]",
+   "u": "https://civitai.com/models/3063383",
+   "p": "Anima/角色/星穹铁道/Aha_anima_v1.safetensors"
+  },
+  "robinsummer_anima_v1": {
+   "n": "robinsummer_anima_v1",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Robin • Summeretto ロビン・夏空の歌 — Honkai: Star Rail 崩壊：スターレイル [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2875742",
+   "p": "Anima/角色/星穹铁道/robinsummer_anima_v1.safetensors"
+  },
+  "cissia_anima_v1": {
+   "n": "cissia_anima_v1",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Cissia シーシィア — Zenless Zone Zero ゼンレスゾーンゼロ [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2848179",
+   "p": "Anima/角色/绝区零/cissia_anima_v1.safetensors"
+  },
+  "dracaene_sunbringer_anima_v2": {
+   "n": "Dracaene_Sunbringer_anima_v2",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Dracaene Sunbringer ドラキナ・サンブリンガー, 2 Outfits — Zenless Zone Zero ゼンレスゾーンゼロ [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2988593",
+   "p": "Anima/角色/绝区零/Dracaene_Sunbringer_anima_v2.safetensors"
+  },
+  "eldreda_anima_v2_final": {
+   "n": "eldreda_anima_v2_final",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Eldreda Sunbringer エルダ・サンブリンガー, 2 Outfits — Zenless Zone Zero ゼンレスゾーンゼロ [Anima+Illustrious+MOSS]",
+   "u": "https://civitai.com/models/2921324",
+   "p": "Anima/角色/绝区零/eldreda_anima_v2_final.safetensors"
+  },
+  "isolde_anima_v1": {
+   "n": "Isolde_anima_v1",
+   "a": "Hoseki",
+   "src": "civitai",
+   "m": "Isolde イゾルデ | Zenless Zone Zero [Anima v1.0]",
+   "u": "https://civitai.com/models/1979746",
+   "p": "Anima/角色/绝区零/Isolde_anima_v1.safetensors"
+  },
+  "lindverne_sunbringer_anima_v3": {
+   "n": "Lindverne_Sunbringer_anima_v3",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Lindverne Sunbringer リンドヴェルヌ・サンブリンガー, 2 Outfits — Zenless Zone Zero ゼンレスゾーンゼロ [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2844249",
+   "p": "Anima/角色/绝区零/Lindverne_Sunbringer_anima_v3.safetensors"
+  },
+  "phoenix_anima_v3_s1284": {
+   "n": "phoenix_anima_v3_s1284",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Phoenix Reffaella フィオニー・レファエラ, 3 Outfits — Zenless Zone Zero ゼンレスゾーンゼロ [Anima+Illustrious+MOSS]",
+   "u": "https://civitai.com/models/2899694",
+   "p": "Anima/角色/绝区零/phoenix_anima_v3_s1284.safetensors"
+  },
+  "promeia_anima_v1": {
+   "n": "promeia_anima_v1",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Promeia プロメイア — Zenless Zone Zero ゼンレスゾーンゼロ [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2921181",
+   "p": "Anima/角色/绝区零/promeia_anima_v1.safetensors"
+  },
+  "remielle dan 12138 v3": {
+   "n": "Remielle Dan 12138 v3",
+   "a": "makimakimakima12138",
+   "src": "civitai",
+   "m": "绝区零 Zenless Zone Zero | 蕾米埃尔·丹 Remielle Dan – 三合一皮肤 3-in-1 Outfits | 空羽呢喃 Feathered Murmurs / 影池独舞 Seashade Pas Seul / 月夜密语 Moonlight Whispers**",
+   "u": "https://civitai.com/models/3036733",
+   "p": "Anima/角色/绝区零/Remielle Dan 12138 v3.safetensors"
+  },
+  "sigrid_anima_v3": {
+   "n": "sigrid_anima_v3",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Sigrid de l'Azur シグリッド・ドゥ・ラズール, 2 Outfits — Zenless Zone Zero ゼンレスゾーンゼロ [Anima + Illustrious+Krea2]",
+   "u": "https://civitai.com/models/2726708",
+   "p": "Anima/角色/绝区零/sigrid_anima_v3.safetensors"
+  },
+  "ye_shunguang_anima_v4": {
+   "n": "ye_shunguang_anima_v4",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Ye Shunguang 葉瞬光, 4 Outfits — Zenless Zone Zero ゼンレスゾーンゼロ [Anima+MOSS]",
+   "u": "https://civitai.com/models/2686266",
+   "p": "Anima/角色/绝区零/ye_shunguang_anima_v4.safetensors"
+  },
+  "yixuan_anima_v1": {
+   "n": "yixuan_anima_v1",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Yixuan 儀玄, 2 Outfits — Zenless Zone Zero ゼンレスゾーンゼロ [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2946477",
+   "p": "Anima/角色/绝区零/yixuan_anima_v1.safetensors"
+  },
+  "aemeath_anima_v2": {
+   "n": "aemeath_anima_v2",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Aemeath エイメス — Wuthering Waves 鳴潮 [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2937408",
+   "p": "Anima/角色/鸣潮/aemeath_anima_v2.safetensors"
+  },
+  "chisa_anima_v1": {
+   "n": "chisa_anima_v1",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Chisa 千咲, 3 Outfits — Wuthering Waves 鳴潮 [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2930235",
+   "p": "Anima/角色/鸣潮/chisa_anima_v1.safetensors"
+  },
+  "hsin_anima_v4": {
+   "n": "hsin_anima_v4",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Hsin 心, 2 Outfits — Wuthering Waves 鳴潮 [Anima+Illustrious+Krea2]",
+   "u": "https://civitai.com/models/2864523",
+   "p": "Anima/角色/鸣潮/hsin_anima_v4.safetensors"
+  },
+  "lily_anima_v1": {
+   "n": "lily_anima_v1",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Lily リリー — Wuthering Waves 鳴潮 [Anima+Illustrious+MOSS]",
+   "u": "https://civitai.com/models/3028076",
+   "p": "Anima/角色/鸣潮/lily_anima_v1.safetensors"
+  },
+  "qingxiao_anima_v1": {
+   "n": "qingxiao_anima_v1",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Qingxiao 清宵 — Wuthering Waves 鳴潮 [Anima+Illustrious+Krea2]",
+   "u": "https://civitai.com/models/2864632",
+   "p": "Anima/角色/鸣潮/qingxiao_anima_v1.safetensors"
+  },
+  "minimax_h3_dmad_4step_full_lora_avg_rank_39_bf16": {
+   "n": "minimax_h3_DMAD_4step_full_lora_avg_rank_39_bf16",
+   "a": "tsolful",
+   "src": "civitai",
+   "m": "Minimax H3 Turbo LoRas",
+   "u": "https://civitai.com/models/2837571",
+   "p": "H3/minimax_h3_DMAD_4step_full_lora_avg_rank_39_bf16.safetensors"
+  },
+  "mysticxxx_mmh3-v4": {
+   "n": "MysticXXX_MMH3-V4",
+   "a": "alcaitiff",
+   "src": "civitai",
+   "m": "[MMH3] Mystic XXX",
+   "u": "https://civitai.com/models/2856467",
+   "p": "H3/MysticXXX_MMH3-V4.safetensors"
+  },
+  "plaguekind-tiddies乳房与真实感滑块0.5-realismslider": {
+   "n": "PlagueKind-tiddies乳房与真实感滑块0.5-realismslider",
+   "a": "Plaguekind",
+   "src": "civitai",
+   "m": "Minimax H3 - Tiddies and Realism Slider",
+   "u": "https://civitai.com/models/2858760",
+   "p": "H3/PlagueKind-tiddies乳房与真实感滑块0.5-realismslider.safetensors"
+  },
+  "walkv1_0弹跳步行_ltx23_i2v-000040.comfy": {
+   "n": "WalkV1_0弹跳步行_LTX23_I2V-000040.comfy",
+   "a": "ai_build_art",
+   "src": "civitai",
+   "m": "Bouncy Walk - LTX / Wan I2V 14B",
+   "u": "https://civitai.com/models/1361346",
+   "p": "H3/WalkV1_0弹跳步行_LTX23_I2V-000040.comfy.safetensors"
+  },
+  "绯雪": {
+   "n": "绯雪",
+   "a": "tanger",
+   "src": "civitai",
+   "m": "",
+   "u": "https://civitai.com/models/3058966",
+   "p": "JS/绯雪.safetensors"
+  },
+  "breast塑性5_fake_real_krea2_loraholic": {
+   "n": "breast塑性5_fake_real_krea2_loraholic",
+   "a": "Loraholic",
+   "src": "civitai",
+   "m": "Real / Fake Breast Slider - (Krea2 + ZIT)",
+   "u": "https://civitai.com/models/2554586",
+   "p": "Krea/breast塑性5_fake_real_krea2_loraholic.safetensors"
+  },
+  "breast大小5_size_v2_krea2_loraholic": {
+   "n": "breast大小5_size_v2_krea2_loraholic",
+   "a": "Loraholic",
+   "src": "civitai",
+   "m": "Breast Size Slider  - (Krea-2 + ZIT)",
+   "u": "https://civitai.com/models/2540187",
+   "p": "Krea/breast大小5_size_v2_krea2_loraholic.safetensors"
+  },
+  "darkestdndkrea2raw": {
+   "n": "DarkestDnDKrea2Raw",
+   "a": "ArsMachina",
+   "src": "civitai",
+   "m": "DnD Darkest Fantasy",
+   "u": "https://civitai.com/models/637882",
+   "p": "Krea/DarkestDnDKrea2Raw.safetensors"
+  },
+  "genital颜色5_color_krea2_loraholic": {
+   "n": "genital颜色5_color_krea2_loraholic",
+   "a": "Loraholic",
+   "src": "civitai",
+   "m": "Genital Color Slider - Krea2",
+   "u": "https://civitai.com/models/2825933",
+   "p": "Krea/genital颜色5_color_krea2_loraholic.safetensors"
+  },
+  "kr2_bustfx_v2": {
+   "n": "KR2_BustFX_v2",
+   "a": "LFMX",
+   "src": "civitai",
+   "m": "BustFX - centered cleavage, flattened cleavage, lifted cleavage, bulging cleavage, breast spilling over",
+   "u": "https://civitai.com/models/2944150",
+   "p": "Krea/KR2_BustFX_v2.safetensors"
+  },
+  "krea2手指_fingering_v0.1": {
+   "n": "Krea2手指_fingering_V0.1",
+   "a": "A_fuzzy_larkin",
+   "src": "civitai",
+   "m": "Krea2_Fingering",
+   "u": "https://civitai.com/models/2813245",
+   "p": "Krea/Krea2手指_fingering_V0.1.safetensors"
+  },
+  "krea2超写实主义-bloomgirls-realism-step00004000": {
+   "n": "krea2超写实主义-bloomgirls-realism-step00004000",
+   "a": "coolstrad",
+   "src": "civitai",
+   "m": "[Krea 2] BloomGirls UltraRealism",
+   "u": "https://civitai.com/models/2735553",
+   "p": "Krea/krea2超写实主义-bloomgirls-realism-step00004000.safetensors"
+  },
+  "labia_阴唇大小4minora_krea2_loraholic": {
+   "n": "labia_阴唇大小4minora_krea2_loraholic",
+   "a": "Loraholic",
+   "src": "civitai",
+   "m": "Innie / Labia Minora Slider - Krea2",
+   "u": "https://civitai.com/models/2811308",
+   "p": "Krea/labia_阴唇大小4minora_krea2_loraholic.safetensors"
+  },
+  "m99阴部塑性_labiaplasty_pussy_8b_krea2": {
+   "n": "m99阴部塑性_labiaplasty_pussy_8b_krea2",
+   "a": "m99",
+   "src": "civitai",
+   "m": "Labiaplasty Innie Pussy Adjuster [KR2 K9B ZImage SDXL Qwen Chroma SD1]",
+   "u": "https://civitai.com/models/112299",
+   "p": "Krea/m99阴部塑性_labiaplasty_pussy_8b_krea2.safetensors"
+  },
+  "realism_engine_krea2_v3.1": {
+   "n": "realism_engine_krea2_v3.1",
+   "a": "razzz",
+   "src": "civitai",
+   "m": "Realism Engine Ideogram 4 + Krea 2",
+   "u": "https://civitai.com/models/2688234",
+   "p": "Krea/realism_engine_krea2_v3.1.safetensors"
+  },
+  "si_(wooupp)_000001000": {
+   "n": "si_(wooupp)_000001000",
+   "a": "DOngPotato",
+   "src": "civitai",
+   "m": "Krea2 si_(wooupp) Style",
+   "u": "https://civitai.com/models/2767709",
+   "p": "Krea/si_(wooupp)_000001000.safetensors"
+  },
+  "skintone_v2_krea2_loraholic": {
+   "n": "skintone_v2_krea2_loraholic",
+   "a": "Loraholic",
+   "src": "civitai",
+   "m": "Skin Tone Slider - (Krea2 + ZIT)",
+   "u": "https://civitai.com/models/2540631",
+   "p": "Krea/skintone_v2_krea2_loraholic.safetensors"
+  },
+  "snofs_krea_v1_4": {
+   "n": "snofs_krea_v1_4",
+   "a": "Ashen3",
+   "src": "civitai",
+   "m": "SNOFS (Sex, Nudes, Other Fun Stuff)",
+   "u": "https://civitai.com/models/1972981",
+   "p": "Krea/snofs_krea_v1_4.safetensors"
+  },
+  "08krea2-cc-mj-风格滤镜": {
+   "n": "08krea2-Cc-MJ-风格滤镜",
+   "a": "",
+   "src": "",
+   "m": "",
+   "u": "",
+   "p": "Krea-1/08krea2-Cc-MJ-风格滤镜.safetensors"
+  },
+  "09krea2-cc风情万种-人像": {
+   "n": "09krea2-Cc风情万种-人像",
+   "a": "",
+   "src": "",
+   "m": "",
+   "u": "",
+   "p": "Krea-1/09krea2-Cc风情万种-人像.safetensors"
+  },
+  "17梦幻动漫somberfantasy_sololora_kr2v1": {
+   "n": "17梦幻动漫SomberFantasy_SoloLoRA_Kr2v1",
+   "a": "sololo_xyz",
+   "src": "civitai",
+   "m": "SomberFantasy SoloLoRA",
+   "u": "https://civitai.com/models/2735412",
+   "p": "Krea-1/17梦幻动漫SomberFantasy_SoloLoRA_Kr2v1.safetensors"
+  },
+  "krea2-masterpieces-v51": {
+   "n": "krea2-masterpieces-v51",
+   "a": "motimalu",
+   "src": "civitai",
+   "m": "Aesthetic Quality Modifiers - Masterpiece",
+   "u": "https://civitai.com/models/929497",
+   "p": "Krea-1/krea2-masterpieces-v51.safetensors"
+  },
+  "3d rpg style": {
+   "n": "3D RPG Style",
+   "a": "Kuuraidezu",
+   "src": "civitai",
+   "m": "3D Cinematic RPG Style",
+   "u": "https://civitai.com/models/2810817",
+   "p": "Krea-2/3D RPG Style.safetensors"
+  },
+  "kook_krea-2-真实幻想05": {
+   "n": "Kook_Krea-2-真实幻想05",
+   "a": "KookYan",
+   "src": "模型内嵌",
+   "m": "",
+   "u": "https://www.modelscope.cn/models/KookYan/Kook_Krea-2-zshx5",
+   "p": "Krea-2/Kook_Krea-2-真实幻想05.safetensors"
+  },
+  "krea2_anything2realcharacters-v3": {
+   "n": "Krea2_Anything2RealCharacters-V3",
+   "a": "AIGC_Singularity",
+   "src": "civitai",
+   "m": "Anything2RealCharacters",
+   "u": "https://civitai.com/models/2808492",
+   "p": "Krea-2/Krea2_Anything2RealCharacters-V3.safetensors"
+  },
+  "krea2_phantomglow_3dcg": {
+   "n": "Krea2_PhantomGlow_3DCG",
+   "a": "zhouwenbin1994",
+   "src": "模型内嵌",
+   "m": "",
+   "u": "https://www.modelscope.cn/models/zhouwenbin1994/Krea2_PhantomGlow_3DCG",
+   "p": "Krea-2/Krea2_PhantomGlow_3DCG.safetensors"
+  },
+  "krea2_wukong_sytle_c1-st5000": {
+   "n": "krea2_wukong_sytle_c1-st5000",
+   "a": "tutujiang8952",
+   "src": "模型内嵌",
+   "m": "UE5 Black Myth: Wukong Scenery style【krea2】黑神话悟空",
+   "u": "https://www.modelscope.cn/models/tutujiang8952/krea2_gujianzhu_sytle",
+   "p": "Krea-2/krea2_wukong_sytle_c1-st5000.safetensors"
+  },
+  "krea_2_in_real_krea2_3320272_epoch_20": {
+   "n": "Krea_2_in_real_krea2_3320272_epoch_20",
+   "a": "Zoropaton",
+   "src": "civitai",
+   "m": "Anime in real",
+   "u": "https://civitai.com/models/1979448",
+   "p": "Krea-2/Krea_2_in_real_krea2_3320272_epoch_20.safetensors"
+  },
+  "light_krea2_loraholic": {
+   "n": "light_krea2_loraholic",
+   "a": "Loraholic",
+   "src": "civitai",
+   "m": "Light Slider - Krea2",
+   "u": "https://civitai.com/models/2764018",
+   "p": "Krea-2/light_krea2_loraholic.safetensors"
+  },
+  "krea2-2d动漫anime_flat_v20_nnegret": {
+   "n": "Krea2-2D动漫Anime_Flat_V20_nnegret",
+   "a": "nnegret",
+   "src": "civitai",
+   "m": "Line Art Anime Flat",
+   "u": "https://civitai.com/models/2741033",
+   "p": "Krea-3/Krea2-2D动漫Anime_Flat_V20_nnegret.safetensors"
+  },
+  "krea2-gpt anime render": {
+   "n": "Krea2-gpt anime render",
+   "a": "Luminatrix",
+   "src": "civitai",
+   "m": "GPT Anime art style",
+   "u": "https://civitai.com/models/2747738",
+   "p": "Krea-3/Krea2-gpt anime render.safetensors"
+  },
+  "krea2-nikki_style_anime_nsw": {
+   "n": "Krea2-Nikki_Style_Anime_NSW",
+   "a": "mikiew",
+   "src": "civitai",
+   "m": "NIkke: Goddess of Victory Style Krea2",
+   "u": "https://civitai.com/models/2727496",
+   "p": "Krea-3/Krea2-Nikki_Style_Anime_NSW.safetensors"
+  },
+  "nijireol krea2 v1 ep5": {
+   "n": "Nijireol Krea2 v1 Ep5",
+   "a": "",
+   "src": "",
+   "m": "",
+   "u": "",
+   "p": "Krea-3/Nijireol Krea2 v1 Ep5.safetensors"
+  },
+  "opulentdarknesskrea2raw": {
+   "n": "OpulentDarknessKrea2Raw",
+   "a": "",
+   "src": "",
+   "m": "",
+   "u": "",
+   "p": "Krea-3/OpulentDarknessKrea2Raw.safetensors"
+  },
+  "adjust_details_and_photorealism_-_krea2_krea2_3275772_epoch_10": {
+   "n": "Adjust_details_AND_photorealism_-_Krea2_krea2_3275772_epoch_10",
+   "a": "maxxxx_civitai",
+   "src": "civitai",
+   "m": "Adjust details AND photorealism",
+   "u": "https://civitai.com/models/890914",
+   "p": "Krea-4/Adjust_details_AND_photorealism_-_Krea2_krea2_3275772_epoch_10.safetensors"
+  },
+  "candid_krea2_loraholic": {
+   "n": "candid_krea2_loraholic",
+   "a": "Loraholic",
+   "src": "civitai",
+   "m": "Candid Slider - (Krea2)",
+   "u": "https://civitai.com/models/2774295",
+   "p": "Krea-5/candid_krea2_loraholic.safetensors"
+  },
+  "k2-mj美学增强afterlight_v1": {
+   "n": "K2-MJ美学增强Afterlight_v1",
+   "a": "alcaitiff",
+   "src": "civitai",
+   "m": "[KREA 2] Afterlight",
+   "u": "https://civitai.com/models/2776767",
+   "p": "Krea-5/K2-MJ美学增强Afterlight_v1.safetensors"
+  },
+  "krea2-cc-ins风-人像": {
+   "n": "krea2-Cc-Ins风-人像",
+   "a": "303145427542",
+   "src": "civitai",
+   "m": "",
+   "u": "https://civitai.com/models/2852775",
+   "p": "Krea-5/krea2-Cc-Ins风-人像.safetensors"
+  },
+  "krea2-cc-mj-影视柔光": {
+   "n": "krea2-Cc-MJ-影视柔光",
+   "a": "",
+   "src": "",
+   "m": "",
+   "u": "",
+   "p": "Krea-5/krea2-Cc-MJ-影视柔光.safetensors"
+  },
+  "krea2_turbo_4step_rank_64_lora_comfyui": {
+   "n": "krea2_turbo_4step_rank_64_lora_comfyui",
+   "a": "",
+   "src": "",
+   "m": "",
+   "u": "",
+   "p": "Krea-5/krea2_turbo_4step_rank_64_lora_comfyui.safetensors"
+  },
+  "krea2rella_c1-st8000": {
+   "n": "Krea2Rella_c1-st8000",
+   "a": "shijingyuan0186",
+   "src": "模型内嵌",
+   "m": "Krea2 Rella Style",
+   "u": "https://www.modelscope.cn/models/shijingyuan0186/Krea2Rella",
+   "p": "Krea2/Krea2Rella_c1-st8000.safetensors"
+  },
+  "krea_midj_1": {
+   "n": "KREA_MIDJ_1",
+   "a": "SPOON_IA",
+   "src": "civitai",
+   "m": "KREA_2_MIDJOURNEY",
+   "u": "https://civitai.com/models/2751419",
+   "p": "Krea2/KREA_MIDJ_1.safetensors"
+  },
+  "light_c1-st2000": {
+   "n": "light_c1-st2000",
+   "a": "BakaFF",
+   "src": "模型内嵌·civitai",
+   "m": "白艺术光影",
+   "u": "https://www.modelscope.cn/models/bakaff/light",
+   "p": "Krea2/light_c1-st2000.safetensors"
+  },
+  "wlop_c1-st4000": {
+   "n": "wlop_c1-st4000",
+   "a": "violetzzzz",
+   "src": "模型内嵌",
+   "m": "",
+   "u": "https://www.modelscope.cn/models/violetzzzz/k2-wlop",
+   "p": "Krea2/wlop_c1-st4000.safetensors"
+  },
+  "z3zz4-k2-4_c1-st5000": {
+   "n": "z3zz4-k2-4_c1-st5000",
+   "a": "storyAura",
+   "src": "模型内嵌·civitai",
+   "m": "Z3ZZ4 Krea 2",
+   "u": "https://www.modelscope.cn/models/storyaura/z3zz4-k2-4",
+   "p": "Krea2/z3zz4-k2-4_c1-st5000.safetensors"
+  },
+  "deepseek_whale_girl_moss_image_base_epoch10": {
+   "n": "deepseek_whale_girl_moss_image_base_epoch10",
+   "a": "HermitST",
+   "src": "civitai",
+   "m": "DeepSeek 小鲸鱼 （大肥鱼） | DeepSeek Whale Girl",
+   "u": "https://civitai.com/models/2697171",
+   "p": "Krea2/角色lora/AI娘/deepseek_whale_girl_moss_image_base_epoch10.safetensors"
+  },
+  "hermitst_aigirls_sixcast_krea2_v1.0": {
+   "n": "HermitST_AIGirls_SixCast_Krea2_v1.0",
+   "a": "HermitST",
+   "src": "civitai",
+   "m": "AI Girls · Six-in-One Cast | AI 娘六人同框 — DeepSeek · Claude · ChatGPT · Grok · Gemini · Qwen (Krea 2 Multi-Character LoRA)",
+   "u": "https://civitai.com/models/3063408",
+   "p": "Krea2/角色lora/AI娘/HermitST_AIGirls_SixCast_Krea2_v1.0.safetensors"
+  },
+  "collei-genshin-lora": {
+   "n": "Collei-Genshin-LoRA",
+   "a": "meilvxj1275",
+   "src": "手填",
+   "m": "",
+   "u": "",
+   "p": "Krea2/角色lora/原神/Collei-Genshin-LoRA.safetensors"
+  },
+  "guoba": {
+   "n": "Guoba",
+   "a": "Connor233",
+   "src": "手填",
+   "m": "",
+   "u": "",
+   "p": "Krea2/角色lora/原神/Guoba.safetensors"
+  },
+  "nahida-genshin-lora": {
+   "n": "Nahida-Genshin-LoRA",
+   "a": "meilvxj1275",
+   "src": "civitai",
+   "m": "",
+   "u": "https://civitai.com/models/3015841",
+   "p": "Krea2/角色lora/原神/Nahida-Genshin-LoRA.safetensors"
+  },
+  "nefer": {
+   "n": "Nefer",
+   "a": "Omniher",
+   "src": "手填",
+   "m": "",
+   "u": "",
+   "p": "Krea2/角色lora/原神/Nefer.safetensors"
+  },
+  "shenhe-genshin-lora": {
+   "n": "Shenhe-Genshin-LoRA",
+   "a": "meilvxj1275",
+   "src": "civitai",
+   "m": "",
+   "u": "https://civitai.com/models/3015781",
+   "p": "Krea2/角色lora/原神/Shenhe-Genshin-LoRA.safetensors"
+  },
+  "venti": {
+   "n": "Venti",
+   "a": "Legendaer",
+   "src": "civitai",
+   "m": "Venti | Genshin Impact",
+   "u": "https://civitai.com/models/968887",
+   "p": "Krea2/角色lora/原神/Venti.safetensors"
+  },
+  "丨原神_安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅": {
+   "n": "丨原神_安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅",
+   "a": "wiehhg_37",
+   "src": "civitai",
+   "m": "【krea2】Genshin Impact_Anastasya Feodorovna Snezhnaya (tsaritsa)丨原神_安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅（冰神）",
+   "u": "https://civitai.com/models/2991819",
+   "p": "Krea2/角色lora/原神/丨原神_安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅.safetensors"
+  },
+  "原神": {
+   "n": "原神",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Ronova ロノヴァ — Genshin Impact 原神 [Anima+Illustrious]",
+   "u": "https://civitai.com/models/2870245",
+   "p": "Krea2/角色lora/原神/原神.safetensors"
+  },
+  "哥伦比亚": {
+   "n": "哥伦比亚",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 原神 Lora 合集 | Krea 2 Genshin Impact LoRA Collection",
+   "u": "https://civitai.com/models/2887348",
+   "p": "Krea2/角色lora/原神/哥伦比亚.safetensors"
+  },
+  "哥伦比娅": {
+   "n": "哥伦比娅",
+   "a": "tanger",
+   "src": "civitai",
+   "m": "【原神-Genshin Impact】哥伦比娅 - Columbina",
+   "u": "https://civitai.com/models/2338667",
+   "p": "Krea2/角色lora/原神/哥伦比娅.safetensors"
+  },
+  "奥黛塔": {
+   "n": "奥黛塔",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 原神 Lora 合集 | Krea 2 Genshin Impact LoRA Collection",
+   "u": "https://civitai.com/models/2887348",
+   "p": "Krea2/角色lora/原神/奥黛塔.safetensors"
+  },
+  "安娜丝塔夏": {
+   "n": "安娜丝塔夏",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 原神 Lora 合集 | Krea 2 Genshin Impact LoRA Collection",
+   "u": "https://civitai.com/models/2887348",
+   "p": "Krea2/角色lora/原神/安娜丝塔夏.safetensors"
+  },
+  "微斯纳": {
+   "n": "微斯纳",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 原神 Lora 合集 | Krea 2 Genshin Impact LoRA Collection",
+   "u": "https://civitai.com/models/2887348",
+   "p": "Krea2/角色lora/原神/微斯纳.safetensors"
+  },
+  "桑多涅": {
+   "n": "桑多涅",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 原神 Lora 合集 | Krea 2 Genshin Impact LoRA Collection",
+   "u": "https://civitai.com/models/2887348",
+   "p": "Krea2/角色lora/原神/桑多涅.safetensors"
+  },
+  "沃雅妮莎": {
+   "n": "沃雅妮莎",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 原神 Lora 合集 | Krea 2 Genshin Impact LoRA Collection",
+   "u": "https://civitai.com/models/2887348",
+   "p": "Krea2/角色lora/原神/沃雅妮莎.safetensors"
+  },
+  "若娜瓦": {
+   "n": "若娜瓦",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 原神 Lora 合集 | Krea 2 Genshin Impact LoRA Collection",
+   "u": "https://civitai.com/models/2887348",
+   "p": "Krea2/角色lora/原神/若娜瓦.safetensors"
+  },
+  "荧皮肤": {
+   "n": "荧皮肤",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 原神 Lora 合集 | Krea 2 Genshin Impact LoRA Collection",
+   "u": "https://civitai.com/models/2887348",
+   "p": "Krea2/角色lora/原神/荧皮肤.safetensors"
+  },
+  "莱茵多特": {
+   "n": "莱茵多特",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 原神 Lora 合集 | Krea 2 Genshin Impact LoRA Collection",
+   "u": "https://civitai.com/models/2887348",
+   "p": "Krea2/角色lora/原神/莱茵多特.safetensors"
+  },
+  "薇斯纳": {
+   "n": "薇斯纳",
+   "a": "tanger",
+   "src": "civitai",
+   "m": "【原神-Genshin Impact】薇斯纳 - Vesna",
+   "u": "https://civitai.com/models/3020079",
+   "p": "Krea2/角色lora/原神/薇斯纳.safetensors"
+  },
+  "10eqxd1j5j8p25k72t72g7cyr0": {
+   "n": "10EQXD1J5J8P25K72T72G7CYR0",
+   "a": "Jaxyeee",
+   "src": "civitai",
+   "m": "Cyrene 昔涟",
+   "u": "https://civitai.com/models/2986385",
+   "p": "Krea2/角色lora/星穹铁道/10EQXD1J5J8P25K72T72G7CYR0.safetensors"
+  },
+  "kafkakrea2_v1": {
+   "n": "kafkaKrea2_v1",
+   "a": "Jaxyeee",
+   "src": "civitai",
+   "m": "kafka krea2",
+   "u": "https://civitai.com/models/2933117",
+   "p": "Krea2/角色lora/星穹铁道/kafkaKrea2_v1.safetensors"
+  },
+  "krea2_银狼": {
+   "n": "Krea2_银狼",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/Krea2_银狼.safetensors"
+  },
+  "thehertakrea2_v1": {
+   "n": "theHertaKrea2_v1",
+   "a": "Jaxyeee",
+   "src": "civitai",
+   "m": "The Herta 大黑塔 krea2",
+   "u": "https://civitai.com/models/3072271",
+   "p": "Krea2/角色lora/星穹铁道/theHertaKrea2_v1.safetensors"
+  },
+  "云璃": {
+   "n": "云璃",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/云璃.safetensors"
+  },
+  "卡芙卡": {
+   "n": "卡芙卡",
+   "a": "kezc513472",
+   "src": "civitai",
+   "m": "krea2 星穹铁道卡芙卡 Star Rail kafuka",
+   "u": "https://civitai.com/models/2845323",
+   "p": "Krea2/角色lora/星穹铁道/卡芙卡.safetensors"
+  },
+  "姬子·启行": {
+   "n": "姬子·启行",
+   "a": "kezc513472",
+   "src": "civitai",
+   "m": "krea2 星穹铁道姬子启行,Star Rail HimekoNova",
+   "u": "https://civitai.com/models/2865856",
+   "p": "Krea2/角色lora/星穹铁道/姬子·启行.safetensors"
+  },
+  "寒鸦": {
+   "n": "寒鸦",
+   "a": "ZIYUE5516",
+   "src": "civitai",
+   "m": "一斩苍穹寒鸦",
+   "u": "https://civitai.com/models/2830788",
+   "p": "Krea2/角色lora/星穹铁道/寒鸦.safetensors"
+  },
+  "托帕": {
+   "n": "托帕",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/托帕.safetensors"
+  },
+  "流萤": {
+   "n": "流萤",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/流萤.safetensors"
+  },
+  "流萤皮肤": {
+   "n": "流萤皮肤",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/流萤皮肤.safetensors"
+  },
+  "火花": {
+   "n": "火花",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/火花.safetensors"
+  },
+  "火花皮肤": {
+   "n": "火花皮肤",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/火花皮肤.safetensors"
+  },
+  "真珠": {
+   "n": "真珠",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/真珠.safetensors"
+  },
+  "知更鸟": {
+   "n": "知更鸟",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/知更鸟.safetensors"
+  },
+  "符玄": {
+   "n": "符玄",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/符玄.safetensors"
+  },
+  "绯英皮肤": {
+   "n": "绯英皮肤",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/绯英皮肤.safetensors"
+  },
+  "花火": {
+   "n": "花火",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/花火.safetensors"
+  },
+  "遐蝶": {
+   "n": "遐蝶",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/遐蝶.safetensors"
+  },
+  "遐蝶皮肤": {
+   "n": "遐蝶皮肤",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/遐蝶皮肤.safetensors"
+  },
+  "长夜月": {
+   "n": "长夜月",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/长夜月.safetensors"
+  },
+  "阿哈": {
+   "n": "阿哈",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/阿哈.safetensors"
+  },
+  "阿哈皮肤": {
+   "n": "阿哈皮肤",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/阿哈皮肤.safetensors"
+  },
+  "风堇皮肤": {
+   "n": "风堇皮肤",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 星穹铁道 Lora 合集 | Krea 2 Honkai: Star Rail LoRA Collection",
+   "u": "https://civitai.com/models/2977579",
+   "p": "Krea2/角色lora/星穹铁道/风堇皮肤.safetensors"
+  },
+  "anby demara (zenless zone zero) krea2 v1": {
+   "n": "Anby Demara (Zenless Zone Zero) Krea2 v1",
+   "a": "UnholyDesiresStudio",
+   "src": "civitai",
+   "m": "Anby Demara - Zenless Zone Zero (Illustrious)",
+   "u": "https://civitai.com/models/1154105",
+   "p": "Krea2/角色lora/绝区零/Anby Demara (Zenless Zone Zero) Krea2 v1.safetensors"
+  },
+  "eldreda_sunbringer_krea2_12138": {
+   "n": "Eldreda_Sunbringer_krea2_12138",
+   "a": "makimakimakima12138",
+   "src": "模型内嵌·civitai",
+   "m": "绝区零 | 大挽昼·艾尔妲·挽昼 | Zenless Zone Zero | Eldreda Sunbringer",
+   "u": "https://www.modelscope.cn/models/makimakimakima12138/Eldreda_Sunbringer_krea2_12138",
+   "p": "Krea2/角色lora/绝区零/Eldreda_Sunbringer_krea2_12138.safetensors"
+  },
+  "ellen joe (zenless zone zero) krea2 v1": {
+   "n": "Ellen Joe (Zenless Zone Zero) Krea2 v1",
+   "a": "UnholyDesiresStudio",
+   "src": "civitai",
+   "m": "Ellen Joe - Zenless Zone Zero (Illustrious)",
+   "u": "https://civitai.com/models/1109860",
+   "p": "Krea2/角色lora/绝区零/Ellen Joe (Zenless Zone Zero) Krea2 v1.safetensors"
+  },
+  "evelyn_chevalier_astra_yao_12138": {
+   "n": "evelyn_chevalier_astra_yao_12138",
+   "a": "makimakimakima12138",
+   "src": "模型内嵌·civitai",
+   "m": "绝区零 Zenless Zone Zero | 天琴座 Lyra | 伊芙琳 Evelyn Chevalier × 耀嘉音 Astra Yao | 双人 LoRA",
+   "u": "https://www.modelscope.cn/models/makimakimakima12138/evelyn_chevalier_astra_yao_12138",
+   "p": "Krea2/角色lora/绝区零/evelyn_chevalier_astra_yao_12138.safetensors"
+  },
+  "janedoezenlesszonezero_v1": {
+   "n": "janeDoeZenlessZoneZero_v1",
+   "a": "SUWanime",
+   "src": "civitai",
+   "m": "Jane Doe Zenless Zone Zero ゼンゼロ Krea 2",
+   "u": "https://civitai.com/models/3046343",
+   "p": "Krea2/角色lora/绝区零/janeDoeZenlessZoneZero_v1.safetensors"
+  },
+  "koleda belobog (zenless zone zero) krea2 v1": {
+   "n": "Koleda Belobog (Zenless Zone Zero) Krea2 v1",
+   "a": "UnholyDesiresStudio",
+   "src": "civitai",
+   "m": "Koleda Belobog - Zenless Zone Zero (Illustrious)",
+   "u": "https://civitai.com/models/1144339",
+   "p": "Krea2/角色lora/绝区零/Koleda Belobog (Zenless Zone Zero) Krea2 v1.safetensors"
+  },
+  "lindverne_sunbringer_and_dracaene_sunbringer12138_krea2_c1-st8000": {
+   "n": "Lindverne_Sunbringer_and_Dracaene_Sunbringer12138_krea2_c1-st8000",
+   "a": "makimakimakima12138",
+   "src": "模型内嵌·civitai",
+   "m": "Zenless Zone Zero｜Lindverne Sunbringer & Dracaene Sunbringer｜林德薇恩・挽昼 & 德蕾琪娜·挽昼｜少女挽昼 & 小挽昼",
+   "u": "https://www.modelscope.cn/models/makimakimakima12138/Lindverne_Sunbringer_and_Dracaene_Sunbringer12138_krea2",
+   "p": "Krea2/角色lora/绝区零/Lindverne_Sunbringer_and_Dracaene_Sunbringer12138_krea2_c1-st8000.safetensors"
+  },
+  "miyabi_raw": {
+   "n": "miyabi_raw",
+   "a": "Beargreenmouse",
+   "src": "civitai",
+   "m": "[Krea2][Zenless Zone Zero]Hoshimi Miyabi 星見雅 星见雅",
+   "u": "https://civitai.com/models/2822269",
+   "p": "Krea2/角色lora/绝区零/miyabi_raw.safetensors"
+  },
+  "norma_hollowell_and_belle": {
+   "n": "Norma_Hollowell_and_belle",
+   "a": "makimakimakima12138",
+   "src": "模型内嵌·civitai",
+   "m": "Norma Hollowell & Belle | 诺姆·霍洛维尔 × 铃 | Zenless Zone Zero 绝区零 — Dual Character LoRA",
+   "u": "https://www.modelscope.cn/models/makimakimakima12138/Norma_Hollowell_and_belle_12138",
+   "p": "Krea2/角色lora/绝区零/Norma_Hollowell_and_belle.safetensors"
+  },
+  "obol_squad_all_in_one_krea2_12138": {
+   "n": "Obol_Squad_all_in_one_krea2_12138",
+   "a": "makimakimakima12138",
+   "src": "模型内嵌·civitai",
+   "m": "Obol Squad (Soldier 11, Trigger, Orphie & Magus, Seed, Isolde) - Zenless Zone Zero / 绝区零 奥波勒斯小队",
+   "u": "https://www.modelscope.cn/models/makimakimakima12138/Obol_Squad_all_in_one_krea2_12138",
+   "p": "Krea2/角色lora/绝区零/Obol_Squad_all_in_one_krea2_12138.safetensors"
+  },
+  "remielle_danmakimakima12138_c1-st8000": {
+   "n": "Remielle_Danmakimakima12138_c1-st8000",
+   "a": "makimakimakima12138",
+   "src": "模型内嵌·civitai",
+   "m": "【绝区零 / ZZZ】蕾米埃尔·丹 Remielle Dan 角色&双皮肤三合一 LoRA (原皮 Default / 月夜密语 Moonlight Whispers / 影池独舞 Seashade Pas Seul)",
+   "u": "https://www.modelscope.cn/models/makimakimakima12138/Remielle_Danmakimakima12138",
+   "p": "Krea2/角色lora/绝区零/Remielle_Danmakimakima12138_c1-st8000.safetensors"
+  },
+  "remielle_krea2_character_r32_clean": {
+   "n": "remielle_krea2_character_r32_clean",
+   "a": "HermitST",
+   "src": "civitai",
+   "m": "Remielle Dan | 蕾米埃尔·丹 | Anima LoRA for Zenless Zone Zero (ZZZ) Characters",
+   "u": "https://civitai.com/models/2719831",
+   "p": "Krea2/角色lora/绝区零/remielle_krea2_character_r32_clean.safetensors"
+  },
+  "velina_airgid_krea2_raw": {
+   "n": "velina_airgid_krea2_raw",
+   "a": "Beargreenmouse",
+   "src": "civitai",
+   "m": "[Krea 2]Velina Airgid LoRA",
+   "u": "https://civitai.com/models/2798226",
+   "p": "Krea2/角色lora/绝区零/velina_airgid_krea2_raw.safetensors"
+  },
+  "vivian_banshee_and_belle_12138": {
+   "n": "vivian_banshee_and_belle_12138",
+   "a": "makimakimakima12138",
+   "src": "模型内嵌·civitai",
+   "m": "[LoRA] Zenless Zone Zero Vivian Banshee & Belle Dual Character Pack | 绝区零 薇薇安·班西与铃 双人同框模型",
+   "u": "https://www.modelscope.cn/models/makimakimakima12138/vivian_banshee_and_belle_12138",
+   "p": "Krea2/角色lora/绝区零/vivian_banshee_and_belle_12138.safetensors"
+  },
+  "ye_shunguang_krea2_fp8_tanger": {
+   "n": "Ye_Shunguang_krea2_fp8_tanger",
+   "a": "tanger",
+   "src": "civitai",
+   "m": "【绝区零-Zenless Zone Zero】叶瞬光 - Ye Shunguang",
+   "u": "https://civitai.com/models/2288139",
+   "p": "Krea2/角色lora/绝区零/Ye_Shunguang_krea2_fp8_tanger.safetensors"
+  },
+  "yunkui_summit_all_in_one_12138": {
+   "n": "Yunkui_Summit_all_in_one_12138",
+   "a": "makimakimakima12138",
+   "src": "模型内嵌·civitai",
+   "m": "ZZZ 绝区零 | 云岿山 Yunkui Summit Girls + 铃 Belle | 仪玄 Yixuan · 橘福福 Ju Fufu · 叶瞬光 Ye Shunguang | Multi-Character LoRA",
+   "u": "https://www.modelscope.cn/models/makimakimakima12138/Yunkui_Summit_all_in_one_12138",
+   "p": "Krea2/角色lora/绝区零/Yunkui_Summit_all_in_one_12138.safetensors"
+  },
+  "克拉蕾": {
+   "n": "克拉蕾",
+   "a": "makimakimakima12138",
+   "src": "模型内嵌·civitai",
+   "m": "绝区零 Zenless Zone Zero｜克拉蕾・弗林特 Claret Flint & 铃 Belle｜二合一角色 LoRA",
+   "u": "https://www.modelscope.cn/models/makimakimakima12138/Claret_Flint_and_belle",
+   "p": "Krea2/角色lora/绝区零/克拉蕾.safetensors"
+  },
+  "千夏": {
+   "n": "千夏",
+   "a": "Beargreenmouse",
+   "src": "civitai",
+   "m": "[Krea2][Zenless Zone Zero]Sunna ちなつ 千夏",
+   "u": "https://civitai.com/models/2869437",
+   "p": "Krea2/角色lora/绝区零/千夏.safetensors"
+  },
+  "月城柳": {
+   "n": "月城柳",
+   "a": "makimakimakima12138",
+   "src": "模型内嵌·civitai",
+   "m": "[ZZZ] Zenless Zone Zero Trio - Miyabi & Yanagi & Belle | 绝区零 三合一：星见雅（含银庭花信）/ 月城柳 / 铃 多角色 LoRA",
+   "u": "https://www.modelscope.cn/models/makimakimakima12138/Hoshimi_Miyabi_Dignified_Blossom_Tsukishiro_Yanagi_belle_12138",
+   "p": "Krea2/角色lora/绝区零/月城柳.safetensors"
+  },
+  "林德薇恩": {
+   "n": "林德薇恩",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 绝区零 Lora 合集 | Krea 2 Zenless Zone Zero LoRA Collection",
+   "u": "https://civitai.com/models/3026578",
+   "p": "Krea2/角色lora/绝区零/林德薇恩.safetensors"
+  },
+  "爱芮": {
+   "n": "爱芮",
+   "a": "makimakimakima12138",
+   "src": "模型内嵌·civitai",
+   "m": "绝区零 Zenless Zone Zero｜妄想天使 Angels of Delusion｜爱芮 Aria「Cuteness Loading」× 千夏 Sunna「Delusions in Business」× 南宫羽 Nangong Yu「Heartfelt Support」｜新皮肤三合一多人 LoRA",
+   "u": "https://www.modelscope.cn/models/makimakimakima12138/Angels_of_Delusion_Angels_Support_Operation",
+   "p": "Krea2/角色lora/绝区零/爱芮.safetensors"
+  },
+  "菲欧妮": {
+   "n": "菲欧妮",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 绝区零 Lora 合集 | Krea 2 Zenless Zone Zero LoRA Collection",
+   "u": "https://civitai.com/models/3026578",
+   "p": "Krea2/角色lora/绝区零/菲欧妮.safetensors"
+  },
+  "千咲": {
+   "n": "千咲",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 鸣潮 Lora 合集 | Krea 2 Wuthering Waves LoRA Collection",
+   "u": "https://civitai.com/models/2887364",
+   "p": "Krea2/角色lora/鸣潮/千咲.safetensors"
+  },
+  "卡提希娅": {
+   "n": "卡提希娅",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 鸣潮 Lora 合集 | Krea 2 Wuthering Waves LoRA Collection",
+   "u": "https://civitai.com/models/2887364",
+   "p": "Krea2/角色lora/鸣潮/卡提希娅.safetensors"
+  },
+  "坎特蕾拉·翡萨烈": {
+   "n": "坎特蕾拉·翡萨烈",
+   "a": "yanyunluan858",
+   "src": "civitai",
+   "m": "鸣潮  坎特蕾拉（Cantarella）",
+   "u": "https://civitai.com/models/2695787",
+   "p": "Krea2/角色lora/鸣潮/坎特蕾拉·翡萨烈.safetensors"
+  },
+  "守岸人": {
+   "n": "守岸人",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 鸣潮 Lora 合集 | Krea 2 Wuthering Waves LoRA Collection",
+   "u": "https://civitai.com/models/2887364",
+   "p": "Krea2/角色lora/鸣潮/守岸人.safetensors"
+  },
+  "安可": {
+   "n": "安可",
+   "a": "creepzzart",
+   "src": "civitai",
+   "m": "鸣潮-安可Encore",
+   "u": "https://civitai.com/models/3056933",
+   "p": "Krea2/角色lora/鸣潮/安可.safetensors"
+  },
+  "弗洛洛": {
+   "n": "弗洛洛",
+   "a": "kifee",
+   "src": "civitai",
+   "m": "(Wuthering Waves) 弗洛洛（Phrolova）双形态 / 原皮 + 港风 [Krea 2]",
+   "u": "https://civitai.com/models/3073490",
+   "p": "Krea2/角色lora/鸣潮/弗洛洛.safetensors"
+  },
+  "弗洛洛·奥斯蒂娜": {
+   "n": "弗洛洛·奥斯蒂娜",
+   "a": "kifee",
+   "src": "civitai",
+   "m": "(Wuthering Waves) 弗洛洛（Phrolova）双形态 / 原皮 + 港风 [Krea 2]",
+   "u": "https://civitai.com/models/3073490",
+   "p": "Krea2/角色lora/鸣潮/弗洛洛·奥斯蒂娜.safetensors"
+  },
+  "心月狐": {
+   "n": "心月狐",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 鸣潮 Lora 合集 | Krea 2 Wuthering Waves LoRA Collection",
+   "u": "https://civitai.com/models/2887364",
+   "p": "Krea2/角色lora/鸣潮/心月狐.safetensors"
+  },
+  "洛可可": {
+   "n": "洛可可",
+   "a": "Astesiaiioi",
+   "src": "模型内嵌",
+   "m": "鸣潮Wuthering Waves 4 in 1-安可、洛可可、釉瑚、维里奈",
+   "u": "https://www.modelscope.cn/models/Astesiaiioi/siheyi",
+   "p": "Krea2/角色lora/鸣潮/洛可可.safetensors"
+  },
+  "清宵": {
+   "n": "清宵",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 鸣潮 Lora 合集 | Krea 2 Wuthering Waves LoRA Collection",
+   "u": "https://civitai.com/models/2887364",
+   "p": "Krea2/角色lora/鸣潮/清宵.safetensors"
+  },
+  "爱弥斯": {
+   "n": "爱弥斯",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 鸣潮 Lora 合集 | Krea 2 Wuthering Waves LoRA Collection",
+   "u": "https://civitai.com/models/2887364",
+   "p": "Krea2/角色lora/鸣潮/爱弥斯.safetensors"
+  },
+  "维里奈": {
+   "n": "维里奈",
+   "a": "Astesiaiioi",
+   "src": "模型内嵌",
+   "m": "鸣潮Wuthering Waves 4 in 1-安可、洛可可、釉瑚、维里奈",
+   "u": "https://www.modelscope.cn/models/Astesiaiioi/siheyi",
+   "p": "Krea2/角色lora/鸣潮/维里奈.safetensors"
+  },
+  "莉莉": {
+   "n": "莉莉",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 鸣潮 Lora 合集 | Krea 2 Wuthering Waves LoRA Collection",
+   "u": "https://civitai.com/models/2887364",
+   "p": "Krea2/角色lora/鸣潮/莉莉.safetensors"
+  },
+  "莉莉_v2": {
+   "n": "莉莉_v2",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 鸣潮 Lora 合集 | Krea 2 Wuthering Waves LoRA Collection",
+   "u": "https://civitai.com/models/2887364",
+   "p": "Krea2/角色lora/鸣潮/莉莉_v2.safetensors"
+  },
+  "赞妮·炎狱": {
+   "n": "赞妮·炎狱",
+   "a": "Techannel",
+   "src": "civitai",
+   "m": "Zani ザンニー, 2 Outfits — Wuthering Waves 鳴潮 [Anima+Illustrious+Krea2]",
+   "u": "https://civitai.com/models/2942218",
+   "p": "Krea2/角色lora/鸣潮/赞妮·炎狱.safetensors"
+  },
+  "达妮娅-觉醒": {
+   "n": "达妮娅-觉醒",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 鸣潮 Lora 合集 | Krea 2 Wuthering Waves LoRA Collection",
+   "u": "https://civitai.com/models/2887364",
+   "p": "Krea2/角色lora/鸣潮/达妮娅-觉醒.safetensors"
+  },
+  "达妮娅": {
+   "n": "达妮娅",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 鸣潮 Lora 合集 | Krea 2 Wuthering Waves LoRA Collection",
+   "u": "https://civitai.com/models/2887364",
+   "p": "Krea2/角色lora/鸣潮/达妮娅.safetensors"
+  },
+  "釉瑚": {
+   "n": "釉瑚",
+   "a": "creepzzart",
+   "src": "civitai",
+   "m": "鸣潮-釉瑚Youhu",
+   "u": "https://civitai.com/models/3058197",
+   "p": "Krea2/角色lora/鸣潮/釉瑚.safetensors"
+  },
+  "锁暝": {
+   "n": "锁暝",
+   "a": "Qiyuanbeisheng",
+   "src": "civitai",
+   "m": "Krea 2 鸣潮 Lora 合集 | Krea 2 Wuthering Waves LoRA Collection",
+   "u": "https://civitai.com/models/2887364",
+   "p": "Krea2/角色lora/鸣潮/锁暝.safetensors"
+  },
+  "moss-image-sft-8-steps": {
+   "n": "MOSS-Image-SFT-8-steps",
+   "a": "",
+   "src": "",
+   "m": "",
+   "u": "",
+   "p": "MOSS/MOSS-Image-SFT-8-steps.safetensors"
+  },
+  "qwen2.1 一致性无偏移_gh_v1.0": {
+   "n": "Qwen2.1 一致性无偏移_GH_V1.0",
+   "a": "",
+   "src": "",
+   "m": "",
+   "u": "",
+   "p": "Qwen-Image-2.1/Qwen2.1 一致性无偏移_GH_V1.0.safetensors"
+  },
+  "qwen2.1_万物移除remove_gh": {
+   "n": "Qwen2.1_万物移除Remove_GH",
+   "a": "",
+   "src": "",
+   "m": "",
+   "u": "",
+   "p": "Qwen-Image-2.1/Qwen2.1_万物移除Remove_GH.safetensors"
+  },
+  "ar_lora_inst_v3abc_comfyui": {
+   "n": "ar_lora_inst_v3abc_comfyui",
+   "a": "",
+   "src": "",
+   "m": "",
+   "u": "",
+   "p": "YuE2/ar_lora_inst_v3abc_comfyui.safetensors"
+  },
+  "krea2_houtei9_style_8000": {
+   "n": "krea2_houtei9_style_8000",
+   "a": "zsl2636880746945",
+   "src": "手填",
+   "m": "",
+   "u": "",
+   "p": ""
+  },
+  "houtei9_style_8000": {
+   "n": "houtei9_style_8000",
+   "a": "zsl2636880746945",
+   "src": "手填",
+   "m": "",
+   "u": "",
+   "p": ""
+  },
+  "krea2_addmicrodetails_krea2_v1": {
+   "n": "krea2_addmicrodetails_krea2_v1",
+   "a": "UnholyDesiresStudio",
+   "src": "手填",
+   "m": "",
+   "u": "",
+   "p": ""
+  },
+  "addmicrodetails_krea2_v1": {
+   "n": "addmicrodetails_krea2_v1",
+   "a": "UnholyDesiresStudio",
+   "src": "手填",
+   "m": "",
+   "u": "",
+   "p": ""
+  },
+  "light_c1-st7000": {
+   "n": "light_c1-st7000",
+   "a": "BakaFF",
+   "src": "同系列（light_c1-st2000）",
+   "m": "",
+   "u": "",
+   "p": ""
+  },
+  "z3zz4-k2-4_c1-st2000": {
+   "n": "z3zz4-k2-4_c1-st2000",
+   "a": "storyAura",
+   "src": "同系列（z3zz4-k2-4_c1-st5000）",
+   "m": "",
+   "u": "",
+   "p": ""
+  }
+ },
+ "aliases": {
+  "minimax_h3_character_swap_v1.1_ref2va_fro.safetensors": "minimax_h3_character_swap_v1.1_ref2va_fro",
+  "minimax_h3_character_swap_v1.1_ref2va_fro": "minimax_h3_character_swap_v1.1_ref2va_fro",
+  "minimax_h3_fl2v_lightx2v_turbo_8step_v1.0_resized_avg_rank_24_bf16.safetensors": "minimax_h3_fl2v_lightx2v_turbo_8step_v1.0_resized_avg_rank_24_bf16",
+  "minimax_h3_fl2v_lightx2v_turbo_8step_v1.0_resized_avg_rank_24_bf16": "minimax_h3_fl2v_lightx2v_turbo_8step_v1.0_resized_avg_rank_24_bf16",
+  "minimax_h3_fl2v_turbo_4step_v1.1_768p_comfyui_bf16.safetensors": "minimax_h3_fl2v_turbo_4step_v1.1_768p_comfyui_bf16",
+  "minimax_h3_fl2v_turbo_4step_v1.1_768p_comfyui_bf16": "minimax_h3_fl2v_turbo_4step_v1.1_768p_comfyui_bf16",
+  "minimax_h3_ref2v_lightx2v_turbo_4step_v0.1_resized_avg_rank_20_bf16.safetensors": "minimax_h3_ref2v_lightx2v_turbo_4step_v0.1_resized_avg_rank_20_bf16",
+  "minimax_h3_ref2v_lightx2v_turbo_4step_v0.1_resized_avg_rank_20_bf16": "minimax_h3_ref2v_lightx2v_turbo_4step_v0.1_resized_avg_rank_20_bf16",
+  "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors": "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16",
+  "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16": "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16",
+  "anima/@style_ningenmame_e010.safetensors": "@style_ningenmame_e010",
+  "anima/@style_ningenmame_e010": "@style_ningenmame_e010",
+  "anima/anima-base-1-light-concepts-v31.safetensors": "anima-base-1-light-concepts-v31",
+  "anima/anima-base-1-light-concepts-v31": "anima-base-1-light-concepts-v31",
+  "anima/anima-base-1-masterpiece-v51.safetensors": "anima-base-1-masterpiece-v51",
+  "anima/anima-base-1-masterpiece-v51": "anima-base-1-masterpiece-v51",
+  "anima/anima-highres-aesthetic-boost.safetensors": "anima-highres-aesthetic-boost",
+  "anima/anima-highres-aesthetic-boost": "anima-highres-aesthetic-boost",
+  "anima/anima-turbo-lora-v0.2.safetensors": "anima-turbo-lora-v0.2",
+  "anima/anima-turbo-lora-v0.2": "anima-turbo-lora-v0.2",
+  "anima/anima_in_real_update_v2_epoch_20.safetensors": "anima_in_real_update_v2_epoch_20",
+  "anima/anima_in_real_update_v2_epoch_20": "anima_in_real_update_v2_epoch_20",
+  "anima/background_detailer_v1-step00000200.safetensors": "background_detailer_v1-step00000200",
+  "anima/background_detailer_v1-step00000200": "background_detailer_v1-step00000200",
+  "anima/basic hands.safetensors": "basic hands",
+  "anima/basic hands": "basic hands",
+  "anima/gouache_an2.9b_v1.safetensors": "gouache_an2.9b_v1",
+  "anima/gouache_an2.9b_v1": "gouache_an2.9b_v1",
+  "anima/kinokohime_v2.safetensors": "kinokohime_v2",
+  "anima/kinokohime_v2": "kinokohime_v2",
+  "anima/konyakarasue_anima1_lora_v42.safetensors": "konyakarasue_anima1_lora_v42",
+  "anima/konyakarasue_anima1_lora_v42": "konyakarasue_anima1_lora_v42",
+  "anima/luminous anime  anima style c lorav1.1_anima_sun.safetensors": "luminous anime  anima style c lorav1.1_anima_sun",
+  "anima/luminous anime  anima style c lorav1.1_anima_sun": "luminous anime  anima style c lorav1.1_anima_sun",
+  "anima/maturefemaleslideranima.safetensors": "maturefemaleslideranima",
+  "anima/maturefemaleslideranima": "maturefemaleslideranima",
+  "anima/mona_watercolor_anima_v2.safetensors": "mona_watercolor_anima_v2",
+  "anima/mona_watercolor_anima_v2": "mona_watercolor_anima_v2",
+  "anima/realesrganx4plusanime_v1.pt": "realesrganx4plusanime_v1",
+  "anima/realesrganx4plusanime_v1": "realesrganx4plusanime_v1",
+  "anima/角色/原神/columbina_anima_v1.safetensors": "columbina_anima_v1",
+  "anima/角色/原神/columbina_anima_v1": "columbina_anima_v1",
+  "anima/角色/原神/nefer_anima_v1.safetensors": "nefer_anima_v1",
+  "anima/角色/原神/nefer_anima_v1": "nefer_anima_v1",
+  "anima/角色/原神/odette_anima_v1.safetensors": "odette_anima_v1",
+  "anima/角色/原神/odette_anima_v1": "odette_anima_v1",
+  "anima/角色/原神/rhinedottir_anima_v1.safetensors": "rhinedottir_anima_v1",
+  "anima/角色/原神/rhinedottir_anima_v1": "rhinedottir_anima_v1",
+  "anima/角色/原神/ronova_anima_v2.safetensors": "ronova_anima_v2",
+  "anima/角色/原神/ronova_anima_v2": "ronova_anima_v2",
+  "anima/角色/原神/sandrone_anima_v1.safetensors": "sandrone_anima_v1",
+  "anima/角色/原神/sandrone_anima_v1": "sandrone_anima_v1",
+  "anima/角色/原神/vesna_anima_v1.safetensors": "vesna_anima_v1",
+  "anima/角色/原神/vesna_anima_v1": "vesna_anima_v1",
+  "anima/角色/原神/vodyanitsa_anima_v2.safetensors": "vodyanitsa_anima_v2",
+  "anima/角色/原神/vodyanitsa_anima_v2": "vodyanitsa_anima_v2",
+  "anima/角色/星穹铁道/aha_anima_v1.safetensors": "aha_anima_v1",
+  "anima/角色/星穹铁道/aha_anima_v1": "aha_anima_v1",
+  "anima/角色/星穹铁道/robinsummer_anima_v1.safetensors": "robinsummer_anima_v1",
+  "anima/角色/星穹铁道/robinsummer_anima_v1": "robinsummer_anima_v1",
+  "anima/角色/绝区零/cissia_anima_v1.safetensors": "cissia_anima_v1",
+  "anima/角色/绝区零/cissia_anima_v1": "cissia_anima_v1",
+  "anima/角色/绝区零/dracaene_sunbringer_anima_v2.safetensors": "dracaene_sunbringer_anima_v2",
+  "anima/角色/绝区零/dracaene_sunbringer_anima_v2": "dracaene_sunbringer_anima_v2",
+  "anima/角色/绝区零/eldreda_anima_v2_final.safetensors": "eldreda_anima_v2_final",
+  "anima/角色/绝区零/eldreda_anima_v2_final": "eldreda_anima_v2_final",
+  "anima/角色/绝区零/isolde_anima_v1.safetensors": "isolde_anima_v1",
+  "anima/角色/绝区零/isolde_anima_v1": "isolde_anima_v1",
+  "anima/角色/绝区零/lindverne_sunbringer_anima_v3.safetensors": "lindverne_sunbringer_anima_v3",
+  "anima/角色/绝区零/lindverne_sunbringer_anima_v3": "lindverne_sunbringer_anima_v3",
+  "anima/角色/绝区零/phoenix_anima_v3_s1284.safetensors": "phoenix_anima_v3_s1284",
+  "anima/角色/绝区零/phoenix_anima_v3_s1284": "phoenix_anima_v3_s1284",
+  "anima/角色/绝区零/promeia_anima_v1.safetensors": "promeia_anima_v1",
+  "anima/角色/绝区零/promeia_anima_v1": "promeia_anima_v1",
+  "anima/角色/绝区零/remielle dan 12138 v3.safetensors": "remielle dan 12138 v3",
+  "anima/角色/绝区零/remielle dan 12138 v3": "remielle dan 12138 v3",
+  "anima/角色/绝区零/sigrid_anima_v3.safetensors": "sigrid_anima_v3",
+  "anima/角色/绝区零/sigrid_anima_v3": "sigrid_anima_v3",
+  "anima/角色/绝区零/ye_shunguang_anima_v4.safetensors": "ye_shunguang_anima_v4",
+  "anima/角色/绝区零/ye_shunguang_anima_v4": "ye_shunguang_anima_v4",
+  "anima/角色/绝区零/yixuan_anima_v1.safetensors": "yixuan_anima_v1",
+  "anima/角色/绝区零/yixuan_anima_v1": "yixuan_anima_v1",
+  "anima/角色/鸣潮/aemeath_anima_v2.safetensors": "aemeath_anima_v2",
+  "anima/角色/鸣潮/aemeath_anima_v2": "aemeath_anima_v2",
+  "anima/角色/鸣潮/chisa_anima_v1.safetensors": "chisa_anima_v1",
+  "anima/角色/鸣潮/chisa_anima_v1": "chisa_anima_v1",
+  "anima/角色/鸣潮/hsin_anima_v4.safetensors": "hsin_anima_v4",
+  "anima/角色/鸣潮/hsin_anima_v4": "hsin_anima_v4",
+  "anima/角色/鸣潮/lily_anima_v1.safetensors": "lily_anima_v1",
+  "anima/角色/鸣潮/lily_anima_v1": "lily_anima_v1",
+  "anima/角色/鸣潮/qingxiao_anima_v1.safetensors": "qingxiao_anima_v1",
+  "anima/角色/鸣潮/qingxiao_anima_v1": "qingxiao_anima_v1",
+  "h3/minimax_h3_dmad_4step_full_lora_avg_rank_39_bf16.safetensors": "minimax_h3_dmad_4step_full_lora_avg_rank_39_bf16",
+  "h3/minimax_h3_dmad_4step_full_lora_avg_rank_39_bf16": "minimax_h3_dmad_4step_full_lora_avg_rank_39_bf16",
+  "h3/mysticxxx_mmh3-v4.safetensors": "mysticxxx_mmh3-v4",
+  "h3/mysticxxx_mmh3-v4": "mysticxxx_mmh3-v4",
+  "h3/plaguekind-tiddies乳房与真实感滑块0.5-realismslider.safetensors": "plaguekind-tiddies乳房与真实感滑块0.5-realismslider",
+  "h3/plaguekind-tiddies乳房与真实感滑块0.5-realismslider": "plaguekind-tiddies乳房与真实感滑块0.5-realismslider",
+  "h3/walkv1_0弹跳步行_ltx23_i2v-000040.comfy.safetensors": "walkv1_0弹跳步行_ltx23_i2v-000040.comfy",
+  "h3/walkv1_0弹跳步行_ltx23_i2v-000040.comfy": "walkv1_0弹跳步行_ltx23_i2v-000040.comfy",
+  "js/绯雪.safetensors": "绯雪",
+  "js/绯雪": "绯雪",
+  "krea/breast塑性5_fake_real_krea2_loraholic.safetensors": "breast塑性5_fake_real_krea2_loraholic",
+  "krea/breast塑性5_fake_real_krea2_loraholic": "breast塑性5_fake_real_krea2_loraholic",
+  "krea/breast大小5_size_v2_krea2_loraholic.safetensors": "breast大小5_size_v2_krea2_loraholic",
+  "krea/breast大小5_size_v2_krea2_loraholic": "breast大小5_size_v2_krea2_loraholic",
+  "krea/darkestdndkrea2raw.safetensors": "darkestdndkrea2raw",
+  "krea/darkestdndkrea2raw": "darkestdndkrea2raw",
+  "krea/genital颜色5_color_krea2_loraholic.safetensors": "genital颜色5_color_krea2_loraholic",
+  "krea/genital颜色5_color_krea2_loraholic": "genital颜色5_color_krea2_loraholic",
+  "krea/kr2_bustfx_v2.safetensors": "kr2_bustfx_v2",
+  "krea/kr2_bustfx_v2": "kr2_bustfx_v2",
+  "krea/krea2手指_fingering_v0.1.safetensors": "krea2手指_fingering_v0.1",
+  "krea/krea2手指_fingering_v0.1": "krea2手指_fingering_v0.1",
+  "krea/krea2超写实主义-bloomgirls-realism-step00004000.safetensors": "krea2超写实主义-bloomgirls-realism-step00004000",
+  "krea/krea2超写实主义-bloomgirls-realism-step00004000": "krea2超写实主义-bloomgirls-realism-step00004000",
+  "krea/labia_阴唇大小4minora_krea2_loraholic.safetensors": "labia_阴唇大小4minora_krea2_loraholic",
+  "krea/labia_阴唇大小4minora_krea2_loraholic": "labia_阴唇大小4minora_krea2_loraholic",
+  "krea/m99阴部塑性_labiaplasty_pussy_8b_krea2.safetensors": "m99阴部塑性_labiaplasty_pussy_8b_krea2",
+  "krea/m99阴部塑性_labiaplasty_pussy_8b_krea2": "m99阴部塑性_labiaplasty_pussy_8b_krea2",
+  "krea/realism_engine_krea2_v3.1.safetensors": "realism_engine_krea2_v3.1",
+  "krea/realism_engine_krea2_v3.1": "realism_engine_krea2_v3.1",
+  "krea/si_(wooupp)_000001000.safetensors": "si_(wooupp)_000001000",
+  "krea/si_(wooupp)_000001000": "si_(wooupp)_000001000",
+  "krea/skintone_v2_krea2_loraholic.safetensors": "skintone_v2_krea2_loraholic",
+  "krea/skintone_v2_krea2_loraholic": "skintone_v2_krea2_loraholic",
+  "krea/snofs_krea_v1_4.safetensors": "snofs_krea_v1_4",
+  "krea/snofs_krea_v1_4": "snofs_krea_v1_4",
+  "krea-1/08krea2-cc-mj-风格滤镜.safetensors": "08krea2-cc-mj-风格滤镜",
+  "krea-1/08krea2-cc-mj-风格滤镜": "08krea2-cc-mj-风格滤镜",
+  "krea-1/09krea2-cc风情万种-人像.safetensors": "09krea2-cc风情万种-人像",
+  "krea-1/09krea2-cc风情万种-人像": "09krea2-cc风情万种-人像",
+  "krea-1/17梦幻动漫somberfantasy_sololora_kr2v1.safetensors": "17梦幻动漫somberfantasy_sololora_kr2v1",
+  "krea-1/17梦幻动漫somberfantasy_sololora_kr2v1": "17梦幻动漫somberfantasy_sololora_kr2v1",
+  "krea-1/krea2-masterpieces-v51.safetensors": "krea2-masterpieces-v51",
+  "krea-1/krea2-masterpieces-v51": "krea2-masterpieces-v51",
+  "krea-2/3d rpg style.safetensors": "3d rpg style",
+  "krea-2/3d rpg style": "3d rpg style",
+  "krea-2/kook_krea-2-真实幻想05.safetensors": "kook_krea-2-真实幻想05",
+  "krea-2/kook_krea-2-真实幻想05": "kook_krea-2-真实幻想05",
+  "krea-2/krea2_anything2realcharacters-v3.safetensors": "krea2_anything2realcharacters-v3",
+  "krea-2/krea2_anything2realcharacters-v3": "krea2_anything2realcharacters-v3",
+  "krea-2/krea2_phantomglow_3dcg.safetensors": "krea2_phantomglow_3dcg",
+  "krea-2/krea2_phantomglow_3dcg": "krea2_phantomglow_3dcg",
+  "krea-2/krea2_wukong_sytle_c1-st5000.safetensors": "krea2_wukong_sytle_c1-st5000",
+  "krea-2/krea2_wukong_sytle_c1-st5000": "krea2_wukong_sytle_c1-st5000",
+  "krea-2/krea_2_in_real_krea2_3320272_epoch_20.safetensors": "krea_2_in_real_krea2_3320272_epoch_20",
+  "krea-2/krea_2_in_real_krea2_3320272_epoch_20": "krea_2_in_real_krea2_3320272_epoch_20",
+  "krea-2/light_krea2_loraholic.safetensors": "light_krea2_loraholic",
+  "krea-2/light_krea2_loraholic": "light_krea2_loraholic",
+  "krea-3/krea2-2d动漫anime_flat_v20_nnegret.safetensors": "krea2-2d动漫anime_flat_v20_nnegret",
+  "krea-3/krea2-2d动漫anime_flat_v20_nnegret": "krea2-2d动漫anime_flat_v20_nnegret",
+  "krea-3/krea2-gpt anime render.safetensors": "krea2-gpt anime render",
+  "krea-3/krea2-gpt anime render": "krea2-gpt anime render",
+  "krea-3/krea2-nikki_style_anime_nsw.safetensors": "krea2-nikki_style_anime_nsw",
+  "krea-3/krea2-nikki_style_anime_nsw": "krea2-nikki_style_anime_nsw",
+  "krea-3/nijireol krea2 v1 ep5.safetensors": "nijireol krea2 v1 ep5",
+  "krea-3/nijireol krea2 v1 ep5": "nijireol krea2 v1 ep5",
+  "krea-3/opulentdarknesskrea2raw.safetensors": "opulentdarknesskrea2raw",
+  "krea-3/opulentdarknesskrea2raw": "opulentdarknesskrea2raw",
+  "krea-4/adjust_details_and_photorealism_-_krea2_krea2_3275772_epoch_10.safetensors": "adjust_details_and_photorealism_-_krea2_krea2_3275772_epoch_10",
+  "krea-4/adjust_details_and_photorealism_-_krea2_krea2_3275772_epoch_10": "adjust_details_and_photorealism_-_krea2_krea2_3275772_epoch_10",
+  "krea-5/candid_krea2_loraholic.safetensors": "candid_krea2_loraholic",
+  "krea-5/candid_krea2_loraholic": "candid_krea2_loraholic",
+  "krea-5/k2-mj美学增强afterlight_v1.safetensors": "k2-mj美学增强afterlight_v1",
+  "krea-5/k2-mj美学增强afterlight_v1": "k2-mj美学增强afterlight_v1",
+  "krea-5/krea2-cc-ins风-人像.safetensors": "krea2-cc-ins风-人像",
+  "krea-5/krea2-cc-ins风-人像": "krea2-cc-ins风-人像",
+  "krea-5/krea2-cc-mj-影视柔光.safetensors": "krea2-cc-mj-影视柔光",
+  "krea-5/krea2-cc-mj-影视柔光": "krea2-cc-mj-影视柔光",
+  "krea-5/krea2_turbo_4step_rank_64_lora_comfyui.safetensors": "krea2_turbo_4step_rank_64_lora_comfyui",
+  "krea-5/krea2_turbo_4step_rank_64_lora_comfyui": "krea2_turbo_4step_rank_64_lora_comfyui",
+  "krea2/krea2rella_c1-st8000.safetensors": "krea2rella_c1-st8000",
+  "krea2/krea2rella_c1-st8000": "krea2rella_c1-st8000",
+  "krea2/krea_midj_1.safetensors": "krea_midj_1",
+  "krea2/krea_midj_1": "krea_midj_1",
+  "krea2/light_c1-st2000.safetensors": "light_c1-st2000",
+  "krea2/light_c1-st2000": "light_c1-st2000",
+  "krea2/si_(wooupp)_000001000.safetensors": "si_(wooupp)_000001000",
+  "krea2/si_(wooupp)_000001000": "si_(wooupp)_000001000",
+  "krea2/wlop_c1-st4000.safetensors": "wlop_c1-st4000",
+  "krea2/wlop_c1-st4000": "wlop_c1-st4000",
+  "krea2/z3zz4-k2-4_c1-st5000.safetensors": "z3zz4-k2-4_c1-st5000",
+  "krea2/z3zz4-k2-4_c1-st5000": "z3zz4-k2-4_c1-st5000",
+  "krea2/角色lora/ai娘/deepseek_whale_girl_moss_image_base_epoch10.safetensors": "deepseek_whale_girl_moss_image_base_epoch10",
+  "krea2/角色lora/ai娘/deepseek_whale_girl_moss_image_base_epoch10": "deepseek_whale_girl_moss_image_base_epoch10",
+  "krea2/角色lora/ai娘/hermitst_aigirls_sixcast_krea2_v1.0.safetensors": "hermitst_aigirls_sixcast_krea2_v1.0",
+  "krea2/角色lora/ai娘/hermitst_aigirls_sixcast_krea2_v1.0": "hermitst_aigirls_sixcast_krea2_v1.0",
+  "krea2/角色lora/原神/collei-genshin-lora.safetensors": "collei-genshin-lora",
+  "krea2/角色lora/原神/collei-genshin-lora": "collei-genshin-lora",
+  "krea2/角色lora/原神/guoba.safetensors": "guoba",
+  "krea2/角色lora/原神/guoba": "guoba",
+  "krea2/角色lora/原神/nahida-genshin-lora.safetensors": "nahida-genshin-lora",
+  "krea2/角色lora/原神/nahida-genshin-lora": "nahida-genshin-lora",
+  "krea2/角色lora/原神/nefer.safetensors": "nefer",
+  "krea2/角色lora/原神/nefer": "nefer",
+  "krea2/角色lora/原神/shenhe-genshin-lora.safetensors": "shenhe-genshin-lora",
+  "krea2/角色lora/原神/shenhe-genshin-lora": "shenhe-genshin-lora",
+  "krea2/角色lora/原神/venti.safetensors": "venti",
+  "krea2/角色lora/原神/venti": "venti",
+  "krea2/角色lora/原神/丨原神_安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅.safetensors": "丨原神_安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅",
+  "krea2/角色lora/原神/丨原神_安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅": "丨原神_安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅",
+  "krea2/角色lora/原神/原神.safetensors": "原神",
+  "krea2/角色lora/原神/原神": "原神",
+  "krea2/角色lora/原神/哥伦比亚.safetensors": "哥伦比亚",
+  "krea2/角色lora/原神/哥伦比亚": "哥伦比亚",
+  "krea2/角色lora/原神/哥伦比娅.safetensors": "哥伦比娅",
+  "krea2/角色lora/原神/哥伦比娅": "哥伦比娅",
+  "krea2/角色lora/原神/奥黛塔.safetensors": "奥黛塔",
+  "krea2/角色lora/原神/奥黛塔": "奥黛塔",
+  "krea2/角色lora/原神/安娜丝塔夏.safetensors": "安娜丝塔夏",
+  "krea2/角色lora/原神/安娜丝塔夏": "安娜丝塔夏",
+  "krea2/角色lora/原神/微斯纳.safetensors": "微斯纳",
+  "krea2/角色lora/原神/微斯纳": "微斯纳",
+  "krea2/角色lora/原神/桑多涅.safetensors": "桑多涅",
+  "krea2/角色lora/原神/桑多涅": "桑多涅",
+  "krea2/角色lora/原神/沃雅妮莎.safetensors": "沃雅妮莎",
+  "krea2/角色lora/原神/沃雅妮莎": "沃雅妮莎",
+  "krea2/角色lora/原神/若娜瓦.safetensors": "若娜瓦",
+  "krea2/角色lora/原神/若娜瓦": "若娜瓦",
+  "krea2/角色lora/原神/荧皮肤.safetensors": "荧皮肤",
+  "krea2/角色lora/原神/荧皮肤": "荧皮肤",
+  "krea2/角色lora/原神/莱茵多特.safetensors": "莱茵多特",
+  "krea2/角色lora/原神/莱茵多特": "莱茵多特",
+  "krea2/角色lora/原神/薇斯纳.safetensors": "薇斯纳",
+  "krea2/角色lora/原神/薇斯纳": "薇斯纳",
+  "krea2/角色lora/星穹铁道/10eqxd1j5j8p25k72t72g7cyr0.safetensors": "10eqxd1j5j8p25k72t72g7cyr0",
+  "krea2/角色lora/星穹铁道/10eqxd1j5j8p25k72t72g7cyr0": "10eqxd1j5j8p25k72t72g7cyr0",
+  "krea2/角色lora/星穹铁道/kafkakrea2_v1.safetensors": "kafkakrea2_v1",
+  "krea2/角色lora/星穹铁道/kafkakrea2_v1": "kafkakrea2_v1",
+  "krea2/角色lora/星穹铁道/krea2_银狼.safetensors": "krea2_银狼",
+  "krea2/角色lora/星穹铁道/krea2_银狼": "krea2_银狼",
+  "krea2/角色lora/星穹铁道/thehertakrea2_v1.safetensors": "thehertakrea2_v1",
+  "krea2/角色lora/星穹铁道/thehertakrea2_v1": "thehertakrea2_v1",
+  "krea2/角色lora/星穹铁道/云璃.safetensors": "云璃",
+  "krea2/角色lora/星穹铁道/云璃": "云璃",
+  "krea2/角色lora/星穹铁道/卡芙卡.safetensors": "卡芙卡",
+  "krea2/角色lora/星穹铁道/卡芙卡": "卡芙卡",
+  "krea2/角色lora/星穹铁道/姬子·启行.safetensors": "姬子·启行",
+  "krea2/角色lora/星穹铁道/姬子·启行": "姬子·启行",
+  "krea2/角色lora/星穹铁道/寒鸦.safetensors": "寒鸦",
+  "krea2/角色lora/星穹铁道/寒鸦": "寒鸦",
+  "krea2/角色lora/星穹铁道/托帕.safetensors": "托帕",
+  "krea2/角色lora/星穹铁道/托帕": "托帕",
+  "krea2/角色lora/星穹铁道/流萤.safetensors": "流萤",
+  "krea2/角色lora/星穹铁道/流萤": "流萤",
+  "krea2/角色lora/星穹铁道/流萤皮肤.safetensors": "流萤皮肤",
+  "krea2/角色lora/星穹铁道/流萤皮肤": "流萤皮肤",
+  "krea2/角色lora/星穹铁道/火花.safetensors": "火花",
+  "krea2/角色lora/星穹铁道/火花": "火花",
+  "krea2/角色lora/星穹铁道/火花皮肤.safetensors": "火花皮肤",
+  "krea2/角色lora/星穹铁道/火花皮肤": "火花皮肤",
+  "krea2/角色lora/星穹铁道/真珠.safetensors": "真珠",
+  "krea2/角色lora/星穹铁道/真珠": "真珠",
+  "krea2/角色lora/星穹铁道/知更鸟.safetensors": "知更鸟",
+  "krea2/角色lora/星穹铁道/知更鸟": "知更鸟",
+  "krea2/角色lora/星穹铁道/符玄.safetensors": "符玄",
+  "krea2/角色lora/星穹铁道/符玄": "符玄",
+  "krea2/角色lora/星穹铁道/绯英皮肤.safetensors": "绯英皮肤",
+  "krea2/角色lora/星穹铁道/绯英皮肤": "绯英皮肤",
+  "krea2/角色lora/星穹铁道/花火.safetensors": "花火",
+  "krea2/角色lora/星穹铁道/花火": "花火",
+  "krea2/角色lora/星穹铁道/遐蝶.safetensors": "遐蝶",
+  "krea2/角色lora/星穹铁道/遐蝶": "遐蝶",
+  "krea2/角色lora/星穹铁道/遐蝶皮肤.safetensors": "遐蝶皮肤",
+  "krea2/角色lora/星穹铁道/遐蝶皮肤": "遐蝶皮肤",
+  "krea2/角色lora/星穹铁道/长夜月.safetensors": "长夜月",
+  "krea2/角色lora/星穹铁道/长夜月": "长夜月",
+  "krea2/角色lora/星穹铁道/阿哈.safetensors": "阿哈",
+  "krea2/角色lora/星穹铁道/阿哈": "阿哈",
+  "krea2/角色lora/星穹铁道/阿哈皮肤.safetensors": "阿哈皮肤",
+  "krea2/角色lora/星穹铁道/阿哈皮肤": "阿哈皮肤",
+  "krea2/角色lora/星穹铁道/风堇皮肤.safetensors": "风堇皮肤",
+  "krea2/角色lora/星穹铁道/风堇皮肤": "风堇皮肤",
+  "krea2/角色lora/绝区零/anby demara (zenless zone zero) krea2 v1.safetensors": "anby demara (zenless zone zero) krea2 v1",
+  "krea2/角色lora/绝区零/anby demara (zenless zone zero) krea2 v1": "anby demara (zenless zone zero) krea2 v1",
+  "krea2/角色lora/绝区零/eldreda_sunbringer_krea2_12138.safetensors": "eldreda_sunbringer_krea2_12138",
+  "krea2/角色lora/绝区零/eldreda_sunbringer_krea2_12138": "eldreda_sunbringer_krea2_12138",
+  "krea2/角色lora/绝区零/ellen joe (zenless zone zero) krea2 v1.safetensors": "ellen joe (zenless zone zero) krea2 v1",
+  "krea2/角色lora/绝区零/ellen joe (zenless zone zero) krea2 v1": "ellen joe (zenless zone zero) krea2 v1",
+  "krea2/角色lora/绝区零/evelyn_chevalier_astra_yao_12138.safetensors": "evelyn_chevalier_astra_yao_12138",
+  "krea2/角色lora/绝区零/evelyn_chevalier_astra_yao_12138": "evelyn_chevalier_astra_yao_12138",
+  "krea2/角色lora/绝区零/janedoezenlesszonezero_v1.safetensors": "janedoezenlesszonezero_v1",
+  "krea2/角色lora/绝区零/janedoezenlesszonezero_v1": "janedoezenlesszonezero_v1",
+  "krea2/角色lora/绝区零/koleda belobog (zenless zone zero) krea2 v1.safetensors": "koleda belobog (zenless zone zero) krea2 v1",
+  "krea2/角色lora/绝区零/koleda belobog (zenless zone zero) krea2 v1": "koleda belobog (zenless zone zero) krea2 v1",
+  "krea2/角色lora/绝区零/lindverne_sunbringer_and_dracaene_sunbringer12138_krea2_c1-st8000.safetensors": "lindverne_sunbringer_and_dracaene_sunbringer12138_krea2_c1-st8000",
+  "krea2/角色lora/绝区零/lindverne_sunbringer_and_dracaene_sunbringer12138_krea2_c1-st8000": "lindverne_sunbringer_and_dracaene_sunbringer12138_krea2_c1-st8000",
+  "krea2/角色lora/绝区零/miyabi_raw.safetensors": "miyabi_raw",
+  "krea2/角色lora/绝区零/miyabi_raw": "miyabi_raw",
+  "krea2/角色lora/绝区零/norma_hollowell_and_belle.safetensors": "norma_hollowell_and_belle",
+  "krea2/角色lora/绝区零/norma_hollowell_and_belle": "norma_hollowell_and_belle",
+  "krea2/角色lora/绝区零/obol_squad_all_in_one_krea2_12138.safetensors": "obol_squad_all_in_one_krea2_12138",
+  "krea2/角色lora/绝区零/obol_squad_all_in_one_krea2_12138": "obol_squad_all_in_one_krea2_12138",
+  "krea2/角色lora/绝区零/remielle_danmakimakima12138_c1-st8000.safetensors": "remielle_danmakimakima12138_c1-st8000",
+  "krea2/角色lora/绝区零/remielle_danmakimakima12138_c1-st8000": "remielle_danmakimakima12138_c1-st8000",
+  "krea2/角色lora/绝区零/remielle_krea2_character_r32_clean.safetensors": "remielle_krea2_character_r32_clean",
+  "krea2/角色lora/绝区零/remielle_krea2_character_r32_clean": "remielle_krea2_character_r32_clean",
+  "krea2/角色lora/绝区零/velina_airgid_krea2_raw.safetensors": "velina_airgid_krea2_raw",
+  "krea2/角色lora/绝区零/velina_airgid_krea2_raw": "velina_airgid_krea2_raw",
+  "krea2/角色lora/绝区零/vivian_banshee_and_belle_12138.safetensors": "vivian_banshee_and_belle_12138",
+  "krea2/角色lora/绝区零/vivian_banshee_and_belle_12138": "vivian_banshee_and_belle_12138",
+  "krea2/角色lora/绝区零/ye_shunguang_krea2_fp8_tanger.safetensors": "ye_shunguang_krea2_fp8_tanger",
+  "krea2/角色lora/绝区零/ye_shunguang_krea2_fp8_tanger": "ye_shunguang_krea2_fp8_tanger",
+  "krea2/角色lora/绝区零/yunkui_summit_all_in_one_12138.safetensors": "yunkui_summit_all_in_one_12138",
+  "krea2/角色lora/绝区零/yunkui_summit_all_in_one_12138": "yunkui_summit_all_in_one_12138",
+  "krea2/角色lora/绝区零/克拉蕾.safetensors": "克拉蕾",
+  "krea2/角色lora/绝区零/克拉蕾": "克拉蕾",
+  "krea2/角色lora/绝区零/千夏.safetensors": "千夏",
+  "krea2/角色lora/绝区零/千夏": "千夏",
+  "krea2/角色lora/绝区零/月城柳.safetensors": "月城柳",
+  "krea2/角色lora/绝区零/月城柳": "月城柳",
+  "krea2/角色lora/绝区零/林德薇恩.safetensors": "林德薇恩",
+  "krea2/角色lora/绝区零/林德薇恩": "林德薇恩",
+  "krea2/角色lora/绝区零/爱芮.safetensors": "爱芮",
+  "krea2/角色lora/绝区零/爱芮": "爱芮",
+  "krea2/角色lora/绝区零/菲欧妮.safetensors": "菲欧妮",
+  "krea2/角色lora/绝区零/菲欧妮": "菲欧妮",
+  "krea2/角色lora/鸣潮/千咲.safetensors": "千咲",
+  "krea2/角色lora/鸣潮/千咲": "千咲",
+  "krea2/角色lora/鸣潮/卡提希娅.safetensors": "卡提希娅",
+  "krea2/角色lora/鸣潮/卡提希娅": "卡提希娅",
+  "krea2/角色lora/鸣潮/坎特蕾拉·翡萨烈.safetensors": "坎特蕾拉·翡萨烈",
+  "krea2/角色lora/鸣潮/坎特蕾拉·翡萨烈": "坎特蕾拉·翡萨烈",
+  "krea2/角色lora/鸣潮/守岸人.safetensors": "守岸人",
+  "krea2/角色lora/鸣潮/守岸人": "守岸人",
+  "krea2/角色lora/鸣潮/安可.safetensors": "安可",
+  "krea2/角色lora/鸣潮/安可": "安可",
+  "krea2/角色lora/鸣潮/弗洛洛.safetensors": "弗洛洛",
+  "krea2/角色lora/鸣潮/弗洛洛": "弗洛洛",
+  "krea2/角色lora/鸣潮/弗洛洛·奥斯蒂娜.safetensors": "弗洛洛·奥斯蒂娜",
+  "krea2/角色lora/鸣潮/弗洛洛·奥斯蒂娜": "弗洛洛·奥斯蒂娜",
+  "krea2/角色lora/鸣潮/心月狐.safetensors": "心月狐",
+  "krea2/角色lora/鸣潮/心月狐": "心月狐",
+  "krea2/角色lora/鸣潮/洛可可.safetensors": "洛可可",
+  "krea2/角色lora/鸣潮/洛可可": "洛可可",
+  "krea2/角色lora/鸣潮/清宵.safetensors": "清宵",
+  "krea2/角色lora/鸣潮/清宵": "清宵",
+  "krea2/角色lora/鸣潮/爱弥斯.safetensors": "爱弥斯",
+  "krea2/角色lora/鸣潮/爱弥斯": "爱弥斯",
+  "krea2/角色lora/鸣潮/绯雪.safetensors": "绯雪",
+  "krea2/角色lora/鸣潮/绯雪": "绯雪",
+  "krea2/角色lora/鸣潮/维里奈.safetensors": "维里奈",
+  "krea2/角色lora/鸣潮/维里奈": "维里奈",
+  "krea2/角色lora/鸣潮/莉莉.safetensors": "莉莉",
+  "krea2/角色lora/鸣潮/莉莉": "莉莉",
+  "krea2/角色lora/鸣潮/莉莉_v2.safetensors": "莉莉_v2",
+  "krea2/角色lora/鸣潮/莉莉_v2": "莉莉_v2",
+  "krea2/角色lora/鸣潮/赞妮·炎狱.safetensors": "赞妮·炎狱",
+  "krea2/角色lora/鸣潮/赞妮·炎狱": "赞妮·炎狱",
+  "krea2/角色lora/鸣潮/达妮娅-觉醒.safetensors": "达妮娅-觉醒",
+  "krea2/角色lora/鸣潮/达妮娅-觉醒": "达妮娅-觉醒",
+  "krea2/角色lora/鸣潮/达妮娅.safetensors": "达妮娅",
+  "krea2/角色lora/鸣潮/达妮娅": "达妮娅",
+  "krea2/角色lora/鸣潮/釉瑚.safetensors": "釉瑚",
+  "krea2/角色lora/鸣潮/釉瑚": "釉瑚",
+  "krea2/角色lora/鸣潮/锁暝.safetensors": "锁暝",
+  "krea2/角色lora/鸣潮/锁暝": "锁暝",
+  "moss/moss-image-sft-8-steps.safetensors": "moss-image-sft-8-steps",
+  "moss/moss-image-sft-8-steps": "moss-image-sft-8-steps",
+  "qwen-image-2.1/qwen2.1 一致性无偏移_gh_v1.0.safetensors": "qwen2.1 一致性无偏移_gh_v1.0",
+  "qwen-image-2.1/qwen2.1 一致性无偏移_gh_v1.0": "qwen2.1 一致性无偏移_gh_v1.0",
+  "qwen-image-2.1/qwen2.1_万物移除remove_gh.safetensors": "qwen2.1_万物移除remove_gh",
+  "qwen-image-2.1/qwen2.1_万物移除remove_gh": "qwen2.1_万物移除remove_gh",
+  "yue2/ar_lora_inst_v3abc_comfyui.safetensors": "ar_lora_inst_v3abc_comfyui",
+  "yue2/ar_lora_inst_v3abc_comfyui": "ar_lora_inst_v3abc_comfyui"
+ }
+}
