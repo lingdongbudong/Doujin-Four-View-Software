@@ -31,7 +31,7 @@
 
 **方式 A · 便携版（推荐给普通用户）**
 
-1. 从本仓库 Releases 下载 `B站灵冻不冻同人四视图_便携版_v3.4.zip`（约 1.1 GB）。
+1. 从本仓库 Releases 下载附件 `Doujin-Four-View-Software_v3.4_portable.zip`（约 1.1 GB；即 `B站灵冻不冻同人四视图_便携版_v3.4.zip`，附件名只支持 ASCII；SHA256 `06fe4db205ce16d3cc67db7da9fdc0b015a9f1bfa46e9b4f9b4faddaa8d18a02`）。
 2. 解压到任意目录（例如 `D:\同人四视图\`），得到 `B站灵冻不冻同人四视图.exe` 与 `使用说明.txt`。
 3. 双击 exe：弹出一个黑色命令行窗口（程序本体，**不要关闭**），浏览器自动打开 `http://127.0.0.1:8777/`。
 

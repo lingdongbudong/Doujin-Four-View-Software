@@ -100,8 +100,8 @@ Doujin-Four-View-Software/
 
 ### 方式一：便携版 exe（普通用户，推荐）
 
-1. 打开本仓库的 **Releases** 页，下载 `B站灵冻不冻同人四视图_便携版_v3.4.zip`（约 1.1 GB）。
-2. 解压到任意可写目录（不要放 `Program Files`），双击 `B站灵冻不冻同人四视图.exe`。
+1. 打开本仓库的 **Releases** 页，下载附件 `Doujin-Four-View-Software_v3.4_portable.zip`（1,146,816,221 字节，约 1.1 GB）—— 即 `B站灵冻不冻同人四视图_便携版_v3.4.zip`（Release 附件名只支持 ASCII 字符）；SHA256 `06fe4db205ce16d3cc67db7da9fdc0b015a9f1bfa46e9b4f9b4faddaa8d18a02`。
+2. 解压到任意目录，双击 `B站灵冻不冻同人四视图.exe`（数据默认存 `%LOCALAPPDATA%`，与 exe 所在位置无关）。
 3. 黑色命令行窗口是程序本体（**别关**），浏览器会自动打开 `http://127.0.0.1:8777/`。
 
 > 作品集图片、Python 与依赖都已打进 exe，无需安装 Python，也无需另放图片文件夹。
